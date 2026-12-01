@@ -77,6 +77,12 @@ pnpm dev
 
 This serves the app locally against your instance at `http://localhost/aiux/tuter-teaches-typing`, signing in through your instance's login page. Restart it after changing `tailwind.app.css`; a running server doesn't pick up changes to that file.
 
+### Continuous deployment
+
+The [Deploy to PDI](.github/workflows/deploy-pdi.yml) GitHub Actions workflow runs on every push to `pdi-8897-scope` that touches the app, and on demand from the **Actions** tab. It runs the tests, lint and a `keys.ts` check (`now-sdk build --frozenKeys`), then waits for approval on the `pdi` environment before it installs the app and runs the ATF suite on the instance. ATF results are reported but don't fail the run yet.
+
+The `pdi` environment holds the login: the variables `SN_SDK_INSTANCE_URL` and `SN_SDK_USER`, and the secret `SN_SDK_USER_PWD` (set it with `gh secret set SN_SDK_USER_PWD --env pdi`). A personal developer instance goes to sleep after a few days without use; wake it at developer.servicenow.com before re-running a failed deploy, and update the secret if the admin password changes.
+
 ## Scripts
 
 | Command                 | What it does                                                         |

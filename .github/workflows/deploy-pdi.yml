@@ -1,0 +1,82 @@
+name: Deploy to PDI
+
+# Checks the app, then installs it on the personal developer instance (PDI) and
+# runs its ATF suite there. The deploy job waits for approval on the `pdi`
+# environment, which holds the instance login:
+#   vars.SN_SDK_INSTANCE_URL, vars.SN_SDK_USER, secrets.SN_SDK_USER_PWD
+# No pull_request trigger, so forked PRs never reach the secrets.
+
+on:
+  push:
+    branches: [pdi-8897-scope]
+    paths:
+      - tuter-teaches-typing/**
+      - .github/workflows/deploy-pdi.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never run two installs against the instance at once.
+concurrency:
+  group: deploy-pdi
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: tuter-teaches-typing
+
+jobs:
+  verify:
+    name: Test, lint and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: tuter-teaches-typing/.nvmrc
+          cache: pnpm
+          cache-dependency-path: tuter-teaches-typing/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+      - run: pnpm lint
+      # Fails if keys.ts is out of date, which would otherwise give records
+      # new sys_ids and create duplicates on the instance.
+      - run: pnpm exec now-sdk build --frozenKeys
+
+  deploy:
+    name: Install on PDI and run ATF
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: pdi
+      url: ${{ vars.SN_SDK_INSTANCE_URL }}/aiux/tuter-teaches-typing/home
+    env:
+      SN_SDK_NODE_ENV: SN_SDK_CI_INSTALL
+      SN_SDK_AUTH_TYPE: basic
+      SN_SDK_INSTANCE_URL: ${{ vars.SN_SDK_INSTANCE_URL }}
+      SN_SDK_USER: ${{ vars.SN_SDK_USER }}
+      SN_SDK_USER_PWD: ${{ secrets.SN_SDK_USER_PWD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: tuter-teaches-typing/.nvmrc
+          cache: pnpm
+          cache-dependency-path: tuter-teaches-typing/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec now-sdk build --frozenKeys
+      - name: Install the app
+        run: pnpm run deploy
+      # "WPM — Full regression" (atf_wpm_suite_full_regression in keys.ts).
+      # Reports without failing the run until the known ATF failures on this
+      # instance are fixed; remove continue-on-error to make it a gate.
+      - name: Run ATF suite
+        continue-on-error: true
+        run: pnpm exec now-sdk cicd testsuite run --test-suite-sys-id 087410c5379642eba608f993efc772c5 -o json
