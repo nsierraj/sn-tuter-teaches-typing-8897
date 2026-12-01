@@ -34,7 +34,7 @@ export const USERS = {
 
 /** \u00a74.2 content fixture, run as the test runner before any impersonation. */
 export function contentFixture() {
-  var lessons = new GlideRecord('x_snc_ttt_lesson');
+  var lessons = new GlideRecord('x_8897_ttt_lesson');
   var passages;
   var seeds;
   var i;
@@ -43,13 +43,13 @@ export function contentFixture() {
   lessons.addActiveQuery();
   lessons.setValue('active', false);
   lessons.updateMultiple();
-  passages = new GlideRecord('x_snc_ttt_passage');
+  passages = new GlideRecord('x_8897_ttt_passage');
   passages.addActiveQuery();
   passages.setValue('active', false);
   passages.updateMultiple();
   seeds = ['sad lads a', 'gash ghash', 'quiet wipe'];
   for (i = 0; i < seeds.length; i += 1) {
-    lesson = new GlideRecord('x_snc_ttt_lesson');
+    lesson = new GlideRecord('x_8897_ttt_lesson');
     lesson.initialize();
     lesson.setValue('title', 'ATF L' + (i + 1));
     lesson.setValue('unit', 'home_row');
@@ -61,7 +61,7 @@ export function contentFixture() {
     lesson.setValue('active', true);
     lesson.insert();
   }
-  passage = new GlideRecord('x_snc_ttt_passage');
+  passage = new GlideRecord('x_8897_ttt_passage');
   passage.initialize();
   passage.setValue('title', 'ATF SP1');
   passage.setValue('text', repeatTo('abel tuter teaches typing to everyone ', 3000));
@@ -686,7 +686,7 @@ export const TESTS = [
             var before;
             var second;
             expect(attemptRecord(first.attempt.sysId).getValue('passage_text')).toBe(passageText('ATF SP1'));
-            sp1 = new GlideRecord('x_snc_ttt_passage');
+            sp1 = new GlideRecord('x_8897_ttt_passage');
             sp1.addQuery('title', 'ATF SP1');
             sp1.query();
             sp1.next();
@@ -744,7 +744,7 @@ export const TESTS = [
             expect(parseFloat(gr.getValue('gross_wpm'))).toBe(40);
             expect(parseInt(gr.getValue('accuracy'), 10)).toBe(100);
             expect(isTrue(gr.getValue('passed'))).toBe(true);
-            expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(5);
+            expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(5);
           });
         });
       }
@@ -770,7 +770,7 @@ export const TESTS = [
             gr = attemptRecord(start.attempt.sysId);
             expect(gr.getValue('state')).toBe('abandoned');
             expect(scoresEmpty(gr)).toBe(true);
-            expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(0);
+            expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(0);
           });
         });
       }
@@ -950,7 +950,7 @@ export const TESTS = [
         run: function run() {
           describe('abandonAttempt(): someone else\'s attempt', function abandonattemptSomeoneElseSAttempt() {
             it('is not found', function isNotFound() {
-              var theirs = new GlideRecord('x_snc_ttt_attempt');
+              var theirs = new GlideRecord('x_8897_ttt_attempt');
               theirs.addQuery('user', asUser('atf.wpm.player_a'));
               theirs.addQuery('state', 'in_progress');
               theirs.query();
@@ -1094,7 +1094,7 @@ export const TESTS = [
             expect(isTrue(gr.getValue('flagged'))).toBe(true);
             expect(isTrue(gr.getValue('passed'))).toBe(false);
             expect(isTrue(gr.getValue('personal_best'))).toBe(false);
-            expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(0);
+            expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(0);
             expect(res.result.coach.rule).toBe(1);
             expect(findLesson(svc().getLessonMap(), lessonByOrder(2).sys_id).status).toBe('locked');
           });
@@ -1228,7 +1228,7 @@ export const TESTS = [
           it('skips it when unlocking', function skipsItWhenUnlocking() {
             var l2 = lessonByOrder(2);
             var l3 = lessonByOrder(3);
-            var gr = new GlideRecord('x_snc_ttt_lesson');
+            var gr = new GlideRecord('x_8897_ttt_lesson');
             var map;
             gr.get(l2.sys_id);
             gr.setValue('active', false);
@@ -1516,7 +1516,7 @@ export const TESTS = [
             after = userRecord('atf.wpm.player_a');
             expect(after.getValue('sys_updated_on')).toBe(updatedOn);
             expect(after.getValue('sys_mod_count')).toBe(modCount);
-            expect(parseInt(after.getValue('x_snc_ttt_words_per_minute_latest'), 10)).toBe(22);
+            expect(parseInt(after.getValue('x_8897_ttt_words_per_minute_latest'), 10)).toBe(22);
           });
         });
       }
@@ -1607,7 +1607,7 @@ export const TESTS = [
       run: function run() {
         describe('br_attempt_guard', function brAttemptGuard() {
           it('neutralizes forged scores', function neutralizesForgedScores() {
-            var gr = new GlideRecordSecure('x_snc_ttt_attempt');
+            var gr = new GlideRecordSecure('x_8897_ttt_attempt');
             var yesterday;
             var id;
             var saved;
@@ -1649,7 +1649,7 @@ export const TESTS = [
             var start = startLesson(1);
             var gr;
             submitAfter(start.attempt.sysId, typeEvenly(lessonByOrder(1).text, 30000), 'complete');
-            gr = new GlideRecordSecure('x_snc_ttt_attempt');
+            gr = new GlideRecordSecure('x_8897_ttt_attempt');
             expect(gr.get(start.attempt.sysId)).toBe(true);
             expect(gr.canWrite()).toBe(false);
             gr.setValue('net_wpm', 200);
@@ -1677,12 +1677,12 @@ export const TESTS = [
             var gr;
             var key;
             submitAfter(start.attempt.sysId, typeEvenly(lessonByOrder(1).text, 30000), 'complete');
-            keysBefore = countRows('x_snc_ttt_attempt_key', 'attempt=' + start.attempt.sysId);
-            gr = new GlideRecordSecure('x_snc_ttt_attempt');
+            keysBefore = countRows('x_8897_ttt_attempt_key', 'attempt=' + start.attempt.sysId);
+            gr = new GlideRecordSecure('x_8897_ttt_attempt');
             gr.get(start.attempt.sysId);
             expect(gr.canDelete()).toBe(false);
             gr.deleteRecord();
-            key = new GlideRecordSecure('x_snc_ttt_attempt_key');
+            key = new GlideRecordSecure('x_8897_ttt_attempt_key');
             key.addQuery('attempt', start.attempt.sysId);
             key.setLimit(1);
             key.query();
@@ -1690,7 +1690,7 @@ export const TESTS = [
             expect(key.canDelete()).toBe(false);
             key.deleteRecord();
             expect(attemptRecord(start.attempt.sysId)).not.toBeNull();
-            expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(keysBefore);
+            expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + start.attempt.sysId)).toBe(keysBefore);
           });
         });
       }
@@ -1719,7 +1719,7 @@ export const TESTS = [
             it('hide another player\'s data', function hideAnotherPlayerSData() {
               var a = asUser('atf.wpm.player_a');
               var attemptId = latestAttempt('atf.wpm.player_a').getUniqueValue();
-              var passage = new GlideRecord('x_snc_ttt_custom_passage');
+              var passage = new GlideRecord('x_8897_ttt_custom_passage');
               var tables;
               var i;
               var gr;
@@ -1727,9 +1727,9 @@ export const TESTS = [
               passage.query();
               passage.next();
 
-              expect(new GlideRecordSecure('x_snc_ttt_attempt').get(attemptId)).toBe(false);
-              expect(new GlideRecordSecure('x_snc_ttt_custom_passage').get(passage.getUniqueValue())).toBe(false);
-              tables = ['x_snc_ttt_attempt', 'x_snc_ttt_attempt_key', 'x_snc_ttt_custom_passage'];
+              expect(new GlideRecordSecure('x_8897_ttt_attempt').get(attemptId)).toBe(false);
+              expect(new GlideRecordSecure('x_8897_ttt_custom_passage').get(passage.getUniqueValue())).toBe(false);
+              tables = ['x_8897_ttt_attempt', 'x_8897_ttt_attempt_key', 'x_8897_ttt_custom_passage'];
               for (i = 0; i < tables.length; i += 1) {
                 gr = new GlideRecordSecure(tables[i]);
                 gr.addQuery('user', a);
@@ -1759,7 +1759,7 @@ export const TESTS = [
               var start = startLesson(1);
               var gr;
               submitAfter(start.attempt.sysId, tooFastLog(lessonByOrder(1).text), 'complete');
-              gr = new GlideRecordSecure('x_snc_ttt_attempt');
+              gr = new GlideRecordSecure('x_8897_ttt_attempt');
               gr.get(start.attempt.sysId);
               expect(gr.flag_reason.canRead()).toBe(false);
               expect(gr.getValue('flag_reason') || '').toBe('');
@@ -1772,7 +1772,7 @@ export const TESTS = [
         run: function run() {
           describe('flag_reason field ACL (admin)', function flagReasonFieldAclAdmin() {
             it('is visible to admins', function isVisibleToAdmins() {
-              var gr = new GlideRecordSecure('x_snc_ttt_attempt');
+              var gr = new GlideRecordSecure('x_8897_ttt_attempt');
               gr.get(latestAttempt('atf.wpm.player_a').getUniqueValue());
               expect(gr.flag_reason.canRead()).toBe(true);
               expect(gr.getValue('flag_reason')).toBe('too_fast');
@@ -1801,15 +1801,15 @@ export const TESTS = [
               setProfileWpm('atf.wpm.player_b', 21, 31);
               mine = new GlideRecordSecure('sys_user');
               mine.get(asUser('atf.wpm.player_a'));
-              expect(mine.x_snc_ttt_words_per_minute_latest.canRead()).toBe(true);
-              expect(mine.x_snc_ttt_words_per_minute_best.canRead()).toBe(true);
-              expect(mine.x_snc_ttt_words_per_minute_latest.canWrite()).toBe(false);
-              expect(mine.x_snc_ttt_words_per_minute_best.canWrite()).toBe(false);
+              expect(mine.x_8897_ttt_words_per_minute_latest.canRead()).toBe(true);
+              expect(mine.x_8897_ttt_words_per_minute_best.canRead()).toBe(true);
+              expect(mine.x_8897_ttt_words_per_minute_latest.canWrite()).toBe(false);
+              expect(mine.x_8897_ttt_words_per_minute_best.canWrite()).toBe(false);
               theirs = new GlideRecordSecure('sys_user');
               theirs.get(asUser('atf.wpm.player_b'));
-              expect(theirs.x_snc_ttt_words_per_minute_latest.canRead()).toBe(false);
-              expect(theirs.x_snc_ttt_words_per_minute_best.canRead()).toBe(false);
-              mine.setValue('x_snc_ttt_words_per_minute_best', 999);
+              expect(theirs.x_8897_ttt_words_per_minute_latest.canRead()).toBe(false);
+              expect(theirs.x_8897_ttt_words_per_minute_best.canRead()).toBe(false);
+              mine.setValue('x_8897_ttt_words_per_minute_best', 999);
               mine.update();
               expect(parseInt(profileWpm('atf.wpm.player_a').best, 10)).toBe(30);
             });
@@ -1823,8 +1823,8 @@ export const TESTS = [
             it('allow admins to read but not write', function allowAdminsToReadButNot() {
               var theirs = new GlideRecordSecure('sys_user');
               theirs.get(asUser('atf.wpm.player_b'));
-              expect(theirs.x_snc_ttt_words_per_minute_best.canRead()).toBe(true);
-              expect(theirs.x_snc_ttt_words_per_minute_best.canWrite()).toBe(false);
+              expect(theirs.x_8897_ttt_words_per_minute_best.canRead()).toBe(true);
+              expect(theirs.x_8897_ttt_words_per_minute_best.canWrite()).toBe(false);
             });
           });
         }
@@ -1837,7 +1837,7 @@ export const TESTS = [
     suite: 'security',
     fixture: true,
     users: ['norole'],
-    description: 'As a user without x_snc_ttt.user, every service method returns no_role, a lesson query returns no rows, and no attempt rows are created (B8 #11).',
+    description: 'As a user without x_8897_ttt.user, every service method returns no_role, a lesson query returns no rows, and no attempt rows are created (B8 #11).',
     steps: [{
       as: 'norole',
       run: function run() {
@@ -1851,7 +1851,7 @@ export const TESTS = [
             expect(s.submitAttempt({ attemptId: lessonId, log: { v: 1, events: [] }, ended: 'exit' }).errorCode).toBe('no_role');
             expect(s.abandonAttempt({ attemptId: lessonId }).errorCode).toBe('no_role');
             expect(s.getLessonMap().errorCode).toBe('no_role');
-            lessons = new GlideRecordSecure('x_snc_ttt_lesson');
+            lessons = new GlideRecordSecure('x_8897_ttt_lesson');
             lessons.setLimit(5);
             lessons.query();
             expect(lessons.next()).toBe(false);
@@ -1878,11 +1878,11 @@ export const TESTS = [
               var gr;
               var check;
               newCustomPassage('Second', repeatTo('second passage text here ', 60));
-              gr = new GlideRecordSecure('x_snc_ttt_custom_passage');
+              gr = new GlideRecordSecure('x_8897_ttt_custom_passage');
               gr.get(first);
               gr.setValue('user', asUser('atf.wpm.player_b'));
               gr.update();
-              check = new GlideRecord('x_snc_ttt_custom_passage');
+              check = new GlideRecord('x_8897_ttt_custom_passage');
               check.get(first);
               expect(check.getValue('user')).toBe(asUser('atf.wpm.player_a'));
             });
@@ -1894,7 +1894,7 @@ export const TESTS = [
         run: function run() {
           describe('custom passage user field (admin)', function customPassageUserFieldAdmin() {
             it('can be reassigned by an admin', function canBeReassignedByAnAdmin() {
-              var second = new GlideRecordSecure('x_snc_ttt_custom_passage');
+              var second = new GlideRecordSecure('x_8897_ttt_custom_passage');
               var check;
               second.addQuery('title', 'Second');
               second.addQuery('user', asUser('atf.wpm.player_a'));
@@ -1902,7 +1902,7 @@ export const TESTS = [
               expect(second.next()).toBe(true);
               second.setValue('user', asUser('atf.wpm.player_b'));
               second.update();
-              check = new GlideRecord('x_snc_ttt_custom_passage');
+              check = new GlideRecord('x_8897_ttt_custom_passage');
               check.get(second.getUniqueValue());
               expect(check.getValue('user')).toBe(asUser('atf.wpm.player_b'));
             });
@@ -1923,13 +1923,13 @@ export const TESTS = [
       run: function run() {
         describe('lesson read ACL', function lessonReadAcl() {
           it('hides inactive lessons', function hidesInactiveLessons() {
-            var l3 = new GlideRecord('x_snc_ttt_lesson');
+            var l3 = new GlideRecord('x_8897_ttt_lesson');
             var gr;
             var titles;
             l3.get(lessonByOrder(3).sys_id);
             l3.setValue('active', false);
             l3.update();
-            gr = new GlideRecordSecure('x_snc_ttt_lesson');
+            gr = new GlideRecordSecure('x_8897_ttt_lesson');
             gr.orderBy('order');
             gr.setLimit(50);
             gr.query();
@@ -1955,8 +1955,8 @@ export const TESTS = [
       run: function run() {
         describe('content ACLs', function contentAcls() {
           it('deny players', function denyPlayers() {
-            var before = countRows('x_snc_ttt_lesson', '');
-            var lesson = new GlideRecordSecure('x_snc_ttt_lesson');
+            var before = countRows('x_8897_ttt_lesson', '');
+            var lesson = new GlideRecordSecure('x_8897_ttt_lesson');
             var l1;
             var edit;
             var sp1;
@@ -1966,17 +1966,17 @@ export const TESTS = [
             lesson.setValue('order', 99);
             lesson.setValue('text', repeatTo('sneaky lesson text ', 80));
             lesson.insert();
-            expect(countRows('x_snc_ttt_lesson', '')).toBe(before);
+            expect(countRows('x_8897_ttt_lesson', '')).toBe(before);
 
             l1 = lessonByOrder(1);
-            edit = new GlideRecordSecure('x_snc_ttt_lesson');
+            edit = new GlideRecordSecure('x_8897_ttt_lesson');
             edit.get(l1.sys_id);
             expect(edit.canWrite()).toBe(false);
             edit.setValue('text', repeatTo('changed text here ', 80));
             edit.update();
             expect(lessonByOrder(1).text).toBe(l1.text);
 
-            sp1 = new GlideRecordSecure('x_snc_ttt_passage');
+            sp1 = new GlideRecordSecure('x_8897_ttt_passage');
             sp1.addQuery('title', 'ATF SP1');
             sp1.query();
             expect(sp1.next()).toBe(true);
@@ -2009,17 +2009,17 @@ export const TESTS = [
           describe('admin attempt ACLs', function adminAttemptAcls() {
             it('allow read, write and delete', function allowReadWriteAndDelete() {
               var id = latestAttempt('atf.wpm.player_a').getUniqueValue();
-              var gr = new GlideRecordSecure('x_snc_ttt_attempt');
+              var gr = new GlideRecordSecure('x_8897_ttt_attempt');
               expect(gr.get(id)).toBe(true);
               expect(gr.canWrite()).toBe(true);
               gr.setValue('net_wpm', 12.5);
               gr.update();
               expect(parseFloat(attemptRecord(id).getValue('net_wpm'))).toBe(12.5);
-              expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + id)).toBeGreaterThan(0);
+              expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + id)).toBeGreaterThan(0);
               expect(gr.canDelete()).toBe(true);
               gr.deleteRecord();
               expect(attemptRecord(id)).toBeNull();
-              expect(countRows('x_snc_ttt_attempt_key', 'attempt=' + id)).toBe(0);
+              expect(countRows('x_8897_ttt_attempt_key', 'attempt=' + id)).toBe(0);
             });
           });
         }
@@ -2042,7 +2042,7 @@ export const TESTS = [
           it('normalizes to plain ASCII with single spaces', function normalizesToPlainAsciiWithSingle() {
             var raw = '\u201cHello\u201d\t\u2014  world\u2026\nThe quick brown fox jumps over the lazy dog again and again.';
             var id = newCustomPassage('Normalize', raw);
-            var gr = new GlideRecord('x_snc_ttt_custom_passage');
+            var gr = new GlideRecord('x_8897_ttt_custom_passage');
             var text;
             gr.get(id);
             text = gr.getValue('text');
@@ -2068,7 +2068,7 @@ export const TESTS = [
             var text = repeatTo('caf\u00e9 au lait is lovely ', 60);
             var id = newCustomPassage('Accents', text);
             expect(id).toBeFalsy();
-            expect(countRows('x_snc_ttt_custom_passage', 'title=Accents')).toBe(0);
+            expect(countRows('x_8897_ttt_custom_passage', 'title=Accents')).toBe(0);
             expect(svc().normalizeText(text, 'custom').message).toBe('Only characters on a standard US keyboard are supported.');
           });
         });
@@ -2095,7 +2095,7 @@ export const TESTS = [
             expect(newCustomPassage('n2001', repeatTo('abcd', 2001))).toBeFalsy();
             trimmed = newCustomPassage('n2000s', repeatTo('abcd', 2000) + '   ');
             expect(trimmed).toBeTruthy();
-            gr = new GlideRecord('x_snc_ttt_custom_passage');
+            gr = new GlideRecord('x_8897_ttt_custom_passage');
             gr.get(trimmed);
             expect(gr.getValue('text').length).toBe(2000);
           });
@@ -2116,7 +2116,7 @@ export const TESTS = [
         describe('br_text_normalize: passage length', function brTextNormalizePassageLength() {
           it('needs at least 3,000 characters', function needsAtLeast3000Characters() {
             function save(n) {
-              var gr = new GlideRecordSecure('x_snc_ttt_passage');
+              var gr = new GlideRecordSecure('x_8897_ttt_passage');
               gr.initialize();
               gr.setValue('title', 'Length ' + n);
               gr.setValue('text', repeatTo('abcd', n));
@@ -2145,7 +2145,7 @@ export const TESTS = [
           var i;
           var gr;
           for (i = 0; i < 100; i += 1) {
-            gr = new GlideRecord('x_snc_ttt_custom_passage');
+            gr = new GlideRecord('x_8897_ttt_custom_passage');
             gr.initialize();
             gr.setValue('user', a);
             gr.setValue('title', 'Bulk ' + i);
@@ -2160,9 +2160,9 @@ export const TESTS = [
           describe('br_custom_owner_limit', function brCustomOwnerLimit() {
             it('rejects the 101st passage', function rejectsThe101stPassage() {
               var a = asUser('atf.wpm.player_a');
-              expect(countRows('x_snc_ttt_custom_passage', 'user=' + a)).toBe(100);
+              expect(countRows('x_8897_ttt_custom_passage', 'user=' + a)).toBe(100);
               expect(newCustomPassage('One too many', repeatTo('one more passage ', 60))).toBeFalsy();
-              expect(countRows('x_snc_ttt_custom_passage', 'user=' + a)).toBe(100);
+              expect(countRows('x_8897_ttt_custom_passage', 'user=' + a)).toBe(100);
             });
           });
         }
@@ -2181,7 +2181,7 @@ export const TESTS = [
       run: function run() {
         describe('br_lesson_order_unique', function brLessonOrderUnique() {
           function save(active) {
-            var gr = new GlideRecordSecure('x_snc_ttt_lesson');
+            var gr = new GlideRecordSecure('x_8897_ttt_lesson');
             gr.initialize();
             gr.setValue('title', 'Order test');
             gr.setValue('unit', 'home_row');
@@ -2212,7 +2212,7 @@ export const TESTS = [
       run: function run() {
         describe('br_attempt_guard: references', function brAttemptGuardReferences() {
           function insert(mode) {
-            var gr = new GlideRecordSecure('x_snc_ttt_attempt');
+            var gr = new GlideRecordSecure('x_8897_ttt_attempt');
             gr.initialize();
             gr.setValue('mode', mode);
             return gr.insert();
@@ -2238,7 +2238,7 @@ export const TESTS = [
       run: function run() {
         describe('br_custom_owner_limit: owner', function brCustomOwnerLimitOwner() {
           it('forces the creator as owner', function forcesTheCreatorAsOwner() {
-            var gr = new GlideRecordSecure('x_snc_ttt_custom_passage');
+            var gr = new GlideRecordSecure('x_8897_ttt_custom_passage');
             var id;
             var check;
             gr.initialize();
@@ -2246,7 +2246,7 @@ export const TESTS = [
             gr.setValue('title', 'Owner test');
             gr.setValue('text', repeatTo('owner test passage ', 60));
             id = gr.insert();
-            check = new GlideRecord('x_snc_ttt_custom_passage');
+            check = new GlideRecord('x_8897_ttt_custom_passage');
             check.get(id);
             expect(check.getValue('user')).toBe(asUser('atf.wpm.player_a'));
           });
@@ -2268,7 +2268,7 @@ export const TESTS = [
           it('clears the reference but keeps the snapshot', function clearsTheReferenceButKeepsThe() {
             var text = repeatTo('history should survive deletes ', 90);
             var id = newCustomPassage('Keep me', text);
-            var stored = new GlideRecord('x_snc_ttt_custom_passage');
+            var stored = new GlideRecord('x_8897_ttt_custom_passage');
             var storedText;
             var res;
             var attemptId;
@@ -2279,7 +2279,7 @@ export const TESTS = [
             res = practiceCustom(id);
             expect(res.result.state).toBe('completed');
             attemptId = latestAttempt('atf.wpm.player_a').getUniqueValue();
-            gr = new GlideRecordSecure('x_snc_ttt_custom_passage');
+            gr = new GlideRecordSecure('x_8897_ttt_custom_passage');
             gr.get(id);
             gr.deleteRecord();
             attempt = attemptRecord(attemptId);

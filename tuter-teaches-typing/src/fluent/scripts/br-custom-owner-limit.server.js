@@ -1,17 +1,17 @@
-// br_custom_owner_limit - before insert on x_snc_ttt_custom_passage (C10).
+// br_custom_owner_limit - before insert on x_8897_ttt_custom_passage (C10).
 // Forces ownership for non-admins and rejects a player's 101st passage.
 (function executeRule(current, _previous) {
   var MAX_PASSAGES = 100;
 
   var ga;
   var count;
-  if (!gs.hasRole('x_snc_ttt.admin')) {
+  if (!gs.hasRole('x_8897_ttt.admin')) {
     current.setValue('user', gs.getUserID());
   }
 
   // Plain GlideAggregate on purpose: the limit counts every passage the owner
   // has, independent of what the caller can read.
-  ga = new GlideAggregate('x_snc_ttt_custom_passage');
+  ga = new GlideAggregate('x_8897_ttt_custom_passage');
   ga.addQuery('user', current.getValue('user'));
   ga.addAggregate('COUNT');
   ga.query();

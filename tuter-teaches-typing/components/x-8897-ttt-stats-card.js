@@ -25,7 +25,7 @@ function renderItem(label, finalText, shownText, delta) {
  * unless the user prefers reduced motion (B7.6); assistive technology always
  * reads the final value.
  */
-@customElement('x-snc-ttt-stats-card')
+@customElement('x-8897-ttt-stats-card')
 export default class StatsCard extends AIUXElement {
   static properties = {
     result: { type: Object, attribute: false },

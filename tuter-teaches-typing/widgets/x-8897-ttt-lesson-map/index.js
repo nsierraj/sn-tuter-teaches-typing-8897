@@ -55,7 +55,7 @@ function renderLoading() {
  * status and the player's best scores. Fires `lesson-select` {lessonId}; the
  * host page writes ?lesson= to the URL. Call refresh() after an attempt.
  */
-@customElement('x-snc-ttt-lesson-map')
+@customElement('x-8897-ttt-lesson-map')
 @name('Lesson Map')
 @description(
   'Shows the Abel Tuter Teaches Typing lessons grouped by unit, with each lesson\'s status (locked, available or passed) and the signed-in user\'s best scores.',
@@ -64,7 +64,7 @@ function renderLoading() {
 @category('custom')
 @chatCompatible(false)
 @server('./server-script.js')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 @discoverable(true)
 export default class LessonMap extends AIUXWidgetElement {
   static fetchDataOnConnect = false;

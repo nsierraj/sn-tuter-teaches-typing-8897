@@ -47,7 +47,7 @@ export default function server(data, options, input) {
   }
 
   try {
-    service = new x_snc_ttt.WpmAttemptService();
+    service = new x_8897_ttt.WpmAttemptService();
   } catch (e) {
     data.isError = true;
     data.errorCode = 'not_installed';
@@ -68,7 +68,7 @@ export default function server(data, options, input) {
   };
 
   service.respond(data, input, {
-    widget: 'x-snc-ttt-typing-session',
+    widget: 'x-8897-ttt-typing-session',
     handlers: {
       getState: function getState() {
         return withConfig({});

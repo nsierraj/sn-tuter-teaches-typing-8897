@@ -24,7 +24,7 @@ These rules carry over from the Hydration Management reference project. Where th
 
 1. All work **MUST** live in the `x_snc_wpm` scope. Do not modify global or other-scope artifacts. **The one approved exception** is the pair of scoped columns `x_snc_wpm_words_per_minute_latest` and `x_snc_wpm_words_per_minute_best` on `sys_user`, with their field ACLs and cross-scope privilege (C2.2). It is owned by this scope, defined in Fluent, and written only by `WpmAttemptService`. Any other change to a platform table needs a spec change first.
 2. Tables, roles, ACLs, business rules, script includes and seed records **MUST** be defined in Fluent (`src/fluent/*.now.ts`). Do not create them in Studio or by editing forms on an instance.
-3. Promote changes dev → test → prod with `pnpm build` then `pnpm deploy`. Never use update sets, and never edit in production.
+3. Promote changes dev → test → prod with `pnpm build` then `pnpm run deploy`. Never use update sets, and never edit in production.
 4. Bump `package.json#version` for every release that goes past dev.
 5. Curriculum lessons and speed-test passages are **product content**, so they are installed on every instance (no `installMethod: 'demo'`). Sample attempts and sample custom passages **MUST** use `$meta: { installMethod: 'demo' }`.
 6. All passage text **MUST** be original or public-domain. Do not copy lesson text, coach art or layouts from commercial typing tutors.

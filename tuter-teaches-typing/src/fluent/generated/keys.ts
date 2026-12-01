@@ -5,6 +5,46 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    'aiux-acl|x-8897-ttt-custom-page|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '1eab95ebce4c4999afc6e2333ce49208'
+                    }
+                    'aiux-acl|x-8897-ttt-custom-passages|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '38ce757823a542aa8a2c1c1bec3548ac'
+                    }
+                    'aiux-acl|x-8897-ttt-dashboard|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '54f9903608454b50b26d8e7f9cb9b5dc'
+                    }
+                    'aiux-acl|x-8897-ttt-history-page|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '15049ee2e6934025b7390ff2e7abb01a'
+                    }
+                    'aiux-acl|x-8897-ttt-history|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: 'd291a1c50f4a4333a1886cd642e81b70'
+                    }
+                    'aiux-acl|x-8897-ttt-home-page|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: 'a5888138488f443fa1a806cc5d1586fc'
+                    }
+                    'aiux-acl|x-8897-ttt-lesson-map|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '241696f5d887472fbb1aaf7e47671fa2'
+                    }
+                    'aiux-acl|x-8897-ttt-lessons-page|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: 'b0e17eba92b1484eb6111332d651dbf6'
+                    }
+                    'aiux-acl|x-8897-ttt-speed-test-page|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '48cb9ecb14d94961a9d7ca63026d5612'
+                    }
+                    'aiux-acl|x-8897-ttt-typing-session|read|allow_if|x_8897_ttt.user': {
+                        table: 'sys_security_acl'
+                        id: '64b26edd773d4c7aabe5ded7aafe9dbb'
+                    }
                     'aiux-color-swatch|tuter-teaches-typing': {
                         table: 'sys_aix_color_swatch'
                         id: 'd57814eb2b2d17561d8a0a3dcc46ab84'
@@ -30,32 +70,32 @@ declare global {
                         id: '37d416b24150d50aa96ee417a9ee6729'
                         deleted: false
                     }
-                    'aiux-dependency|x-snc-ttt-stats-card.js': {
+                    'aiux-dependency|x-8897-ttt-stats-card.js': {
                         table: 'sys_aix_dependency'
                         id: 'c5426b8ef560f311e213207cac5f22e7'
                         deleted: false
                     }
-                    'aiux-experience-page-rel|x-snc-ttt-custom-page': {
+                    'aiux-experience-page-rel|x-8897-ttt-custom-page': {
                         table: 'sys_aix_experience_page_rel'
                         id: '725553ed5c37f45048ca778fb682bfcf'
                         deleted: false
                     }
-                    'aiux-experience-page-rel|x-snc-ttt-history-page': {
+                    'aiux-experience-page-rel|x-8897-ttt-history-page': {
                         table: 'sys_aix_experience_page_rel'
                         id: 'd5fdde51cd55b602b3bee4ae8113f259'
                         deleted: false
                     }
-                    'aiux-experience-page-rel|x-snc-ttt-home-page': {
+                    'aiux-experience-page-rel|x-8897-ttt-home-page': {
                         table: 'sys_aix_experience_page_rel'
                         id: 'fe5d918d97c1e66485e29390e0fcc267'
                         deleted: false
                     }
-                    'aiux-experience-page-rel|x-snc-ttt-lessons-page': {
+                    'aiux-experience-page-rel|x-8897-ttt-lessons-page': {
                         table: 'sys_aix_experience_page_rel'
                         id: '69594926cd6887c592318bd12a153be3'
                         deleted: false
                     }
-                    'aiux-experience-page-rel|x-snc-ttt-speed-test-page': {
+                    'aiux-experience-page-rel|x-8897-ttt-speed-test-page': {
                         table: 'sys_aix_experience_page_rel'
                         id: '6caff73c4f48d0d66d613edbf72c6e96'
                         deleted: false
@@ -80,137 +120,137 @@ declare global {
                         id: '952cd3e279d4b7eba22af745631956d0'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-custom-page|document-title.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-custom-page|document-title.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '497e3ce4ba4607c1017d5b91697feab4'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-custom-page|icon-directive.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-custom-page|icon-directive.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '0e2dcb9909a526c9aad822947f61eaf8'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-custom-passages|aria-live-controller.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-custom-passages|aria-live-controller.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '61ff61df18b02a487e5eb17ab5120925'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-custom-passages|format.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-custom-passages|format.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '62557ab25e76e5e765506dca9addf698'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-dashboard|format.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-dashboard|format.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '86fb12d7ada2b2ecec792d321bff7ebe'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-history-page|document-title.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-history-page|document-title.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '6185efd610cd8f9baadf3cebc9ee6cd3'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-history|format.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-history|format.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '3feeb53a1819874e1983ecf55db98a8f'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-history|x-snc-ttt-stats-card.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-history|x-8897-ttt-stats-card.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: 'b4b8201af7228b7ab7d12eba69290c49'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-home-page|document-title.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-home-page|document-title.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: 'd10d8970753076c7a852a492e332bba4'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-lesson-map|format.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-lesson-map|format.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '1bfb3875463b884f3d0c7ce6599a7b6a'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-lessons-page|document-title.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-lessons-page|document-title.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: 'ca510ed7933f02c2db7040b595fe726e'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-lessons-page|icon-directive.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-lessons-page|icon-directive.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '8b61e4afa0597ff93e59890c1e124cc8'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-speed-test-page|document-title.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-speed-test-page|document-title.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: 'c19f5dcba133dd4a5520af695e963850'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-typing-session|aria-live-controller.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-typing-session|aria-live-controller.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '7ddbf81de1fb04a7e11d1460698a37f8'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-typing-session|format.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-typing-session|format.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: 'ec07b3e07d22387ca7b471b647771a28'
                         deleted: false
                     }
-                    'aiux-m2m-widget-dep|x-snc-ttt-typing-session|x-snc-ttt-stats-card.js': {
+                    'aiux-m2m-widget-dep|x-8897-ttt-typing-session|x-8897-ttt-stats-card.js': {
                         table: 'sys_aix_m2m_widget_dependency'
                         id: '9c658f924c4e515002b5751934d1341c'
                         deleted: false
                     }
-                    'aiux-page-widget|x-snc-ttt-custom-page': {
+                    'aiux-page-widget|x-8897-ttt-custom-page': {
                         table: 'sys_aix_widget'
                         id: '1a9dd26529656687b04c7026fbbe6767'
                         deleted: false
                     }
-                    'aiux-page-widget|x-snc-ttt-history-page': {
+                    'aiux-page-widget|x-8897-ttt-history-page': {
                         table: 'sys_aix_widget'
                         id: '93ee0717bfc162fd527fbaa17bfe9b3c'
                         deleted: false
                     }
-                    'aiux-page-widget|x-snc-ttt-home-page': {
+                    'aiux-page-widget|x-8897-ttt-home-page': {
                         table: 'sys_aix_widget'
                         id: '6f608bb36e3cb9f10d961bfdc89bbe19'
                         deleted: false
                     }
-                    'aiux-page-widget|x-snc-ttt-lessons-page': {
+                    'aiux-page-widget|x-8897-ttt-lessons-page': {
                         table: 'sys_aix_widget'
                         id: 'bea45afb13f4b2bcc7d5df0817700a01'
                         deleted: false
                     }
-                    'aiux-page-widget|x-snc-ttt-speed-test-page': {
+                    'aiux-page-widget|x-8897-ttt-speed-test-page': {
                         table: 'sys_aix_widget'
                         id: '60972b4ece363774df7db0c0045f1fb5'
                         deleted: false
                     }
-                    'aiux-page|x-snc-ttt-custom-page': {
+                    'aiux-page|x-8897-ttt-custom-page': {
                         table: 'sys_aix_page'
                         id: '8c607c3df64632d54527cb1fabecd333'
                         deleted: false
                     }
-                    'aiux-page|x-snc-ttt-history-page': {
+                    'aiux-page|x-8897-ttt-history-page': {
                         table: 'sys_aix_page'
                         id: '2cb033e0970dfef64c05e019dc15dcbe'
                         deleted: false
                     }
-                    'aiux-page|x-snc-ttt-home-page': {
+                    'aiux-page|x-8897-ttt-home-page': {
                         table: 'sys_aix_page'
                         id: 'e9a3aaef24d6295531200ee16e039dae'
                         deleted: false
                     }
-                    'aiux-page|x-snc-ttt-lessons-page': {
+                    'aiux-page|x-8897-ttt-lessons-page': {
                         table: 'sys_aix_page'
                         id: '3367afd224e2782bbb189b9ece9978a6'
                         deleted: false
                     }
-                    'aiux-page|x-snc-ttt-speed-test-page': {
+                    'aiux-page|x-8897-ttt-speed-test-page': {
                         table: 'sys_aix_page'
                         id: '98ce92c14331a19efbcb55c98eda24b3'
                         deleted: false
                     }
-                    'aiux-project|x_snc_ttt': {
+                    'aiux-project|x_8897_ttt': {
                         table: 'sys_aix_project'
                         id: '311d3410dca3c8bcdac78c96e670b971'
                         deleted: false
@@ -220,27 +260,27 @@ declare global {
                         id: '0624251aac521df2b0916d9abf6de2ba'
                         deleted: false
                     }
-                    'aiux-widget|x-snc-ttt-custom-passages': {
+                    'aiux-widget|x-8897-ttt-custom-passages': {
                         table: 'sys_aix_widget'
                         id: '9ee35f039e4b08241742385123cdb1c6'
                         deleted: false
                     }
-                    'aiux-widget|x-snc-ttt-dashboard': {
+                    'aiux-widget|x-8897-ttt-dashboard': {
                         table: 'sys_aix_widget'
                         id: 'a2f2d8c1d1e67a31f60fd2d315847aef'
                         deleted: false
                     }
-                    'aiux-widget|x-snc-ttt-history': {
+                    'aiux-widget|x-8897-ttt-history': {
                         table: 'sys_aix_widget'
                         id: '50243bb7632f143c835a8cf8a1db5223'
                         deleted: false
                     }
-                    'aiux-widget|x-snc-ttt-lesson-map': {
+                    'aiux-widget|x-8897-ttt-lesson-map': {
                         table: 'sys_aix_widget'
                         id: '81bfaa33bf3aa977a63182f3c38e1b97'
                         deleted: false
                     }
-                    'aiux-widget|x-snc-ttt-typing-session': {
+                    'aiux-widget|x-8897-ttt-typing-session': {
                         table: 'sys_aix_widget'
                         id: 'def08db6b71770ccdcbf66541c7bb920'
                         deleted: false
@@ -1834,11 +1874,11 @@ declare global {
                         id: '0c45618e3edd4c51bf8482769529f85b'
                     }
                     demo_custom_passage_01: {
-                        table: 'x_snc_ttt_custom_passage'
+                        table: 'x_8897_ttt_custom_passage'
                         id: '4c3c1a0e6145422e9351d44bf406e166'
                     }
                     demo_custom_passage_02: {
-                        table: 'x_snc_ttt_custom_passage'
+                        table: 'x_8897_ttt_custom_passage'
                         id: '6a28bdafb388408f8f3d88f4e6aca62d'
                     }
                     group_wpm_players: {
@@ -1894,123 +1934,123 @@ declare global {
                         id: 'df6e992d65ba48cd95dfe1989676aadc'
                     }
                     seed_lesson_01: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '93e198b5b9804941a128343abd5302be'
                     }
                     seed_lesson_02: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '7da1db25371349ee911a579e8abb289d'
                     }
                     seed_lesson_03: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '6a1551a883934d7d826e6c1500a220b0'
                     }
                     seed_lesson_04: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '98d92de627924f549c0aec4326de97f2'
                     }
                     seed_lesson_05: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '4ba4f46ae79948599ff845fd53d51319'
                     }
                     seed_lesson_06: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '376a770ff4704366b1cb1231a469cecf'
                     }
                     seed_lesson_07: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '98e2012942704db2960af0220221e3bd'
                     }
                     seed_lesson_08: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '2b77494cda204839b2999072ac72652b'
                     }
                     seed_lesson_09: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '2c90609c9bae44ad90d72cdab365738d'
                     }
                     seed_lesson_10: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '9b276bc4ead44decac8ae9ea06ac913d'
                     }
                     seed_lesson_11: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'e4752746279b4b42b770dfbd59d89188'
                     }
                     seed_lesson_12: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'c205b5c9b5df4c63a32b35583de62801'
                     }
                     seed_lesson_13: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'dc0a23225084470098b78d6a28e2c655'
                     }
                     seed_lesson_14: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '0258eee63c1943e9bb1c28130973c718'
                     }
                     seed_lesson_15: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'fb71fb5199cf42a1b9be2b3aeb24fc27'
                     }
                     seed_lesson_16: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '2c889e41ba8f4a618a13b47ac2ace6d4'
                     }
                     seed_lesson_17: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '5e2822e1e61044aa9063826c9aab0d75'
                     }
                     seed_lesson_18: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '787ef8a9eb9a42898bd3aec8a665650a'
                     }
                     seed_lesson_19: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'e99a07a344384fa2826f051ce34784da'
                     }
                     seed_lesson_20: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '75b29a4ecf7b4a8590669c8520c931be'
                     }
                     seed_lesson_21: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '6b8adf248ee34e9e800def0dc80980fc'
                     }
                     seed_lesson_22: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '5ce2d2093151409cb4e53cc3d2ca4155'
                     }
                     seed_lesson_23: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: '09e9233670d34c0fa67c4321570183c7'
                     }
                     seed_lesson_24: {
-                        table: 'x_snc_ttt_lesson'
+                        table: 'x_8897_ttt_lesson'
                         id: 'eb1bef64827a4054a98ab694b45627c1'
                     }
                     seed_passage_01: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: '27435896d23b4515b39f4638cab0852b'
                     }
                     seed_passage_02: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: '8c4f2cae689c48bdb645db94cecbbab7'
                     }
                     seed_passage_03: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: 'a2cd00fbc48a45d09c18fd409e70fb19'
                     }
                     seed_passage_04: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: 'e438b9c2838e4b65adaae663114200b7'
                     }
                     seed_passage_05: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: '7215ce378f2a425ca3ca6d932d2d0a6c'
                     }
                     seed_passage_06: {
-                        table: 'x_snc_ttt_passage'
+                        table: 'x_8897_ttt_passage'
                         id: '56760c0755ef47be814706dab9aa36fa'
                     }
                     si_wpm_attempt_service: {
@@ -2091,7 +2131,7 @@ declare global {
                         table: 'sys_choice'
                         id: '019c03d6399f4953ac84509b2bae2841'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                             value: 'rejected'
                             language: 'en'
@@ -2126,7 +2166,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '02214565f0564786beb19eb567853f4f'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'completed_on'
                             language: 'en'
                         }
@@ -2152,7 +2192,7 @@ declare global {
                         id: '02c20da32fdd4dd7a3d578ee8ac84de6'
                         key: {
                             name: 'sys_user'
-                            element: 'x_snc_ttt_words_per_minute_best'
+                            element: 'x_8897_ttt_words_per_minute_best'
                             language: 'en'
                         }
                     },
@@ -2200,7 +2240,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '04083306623740dc925908fd67e2fbf6'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'accuracy'
                             language: 'en'
                         }
@@ -2273,7 +2313,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '05dd672856e64ef58c227a618cb1df70'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'NULL'
                         }
                     },
@@ -2410,7 +2450,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '074c4d01bfa344a5b801cdf01b3e6672'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'text'
                         }
                     },
@@ -2426,7 +2466,7 @@ declare global {
                         table: 'sys_choice_set'
                         id: '079c57251a394c97b830bcf3e4330850'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                         }
                     },
@@ -2447,7 +2487,7 @@ declare global {
                         table: 'sys_choice'
                         id: '07da7e209cf84228807ce66b0e477004'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                             value: 'in_progress'
                             language: 'en'
@@ -2466,7 +2506,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '080dd5dff90f479e9df4bbca12750a12'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'title'
                             language: 'en'
                         }
@@ -2531,7 +2571,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '0a816bb4e5114855a73383a9fc65983b'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'active'
                         }
                     },
@@ -2547,7 +2587,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '0abc5c4dd0404a40b9d28f3ad2ca572b'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'title'
                         }
                     },
@@ -2555,7 +2595,7 @@ declare global {
                         table: 'sys_choice'
                         id: '0acbbb60e9ea4fb4a8975d0896142956'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'home_row'
                             language: 'en'
@@ -2566,7 +2606,7 @@ declare global {
                         table: 'sys_db_object'
                         id: '0b351c0a26ef461688ec27290dc39f72'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                         }
                     },
                     {
@@ -2601,7 +2641,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -2670,7 +2710,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -2744,7 +2784,7 @@ declare global {
                         table: 'sys_db_object'
                         id: '0ecf9ad9e58148348b34f2caabecbecb'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                         }
                     },
                     {
@@ -2882,7 +2922,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '11bf884f3f144489aa1b656cf7e76ec4'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flagged'
                         }
                     },
@@ -2922,7 +2962,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '12e698982bbd43c2b7c531e3492551ba'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'min_accuracy'
                             language: 'en'
                         }
@@ -2992,7 +3032,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -3002,7 +3042,7 @@ declare global {
                         id: '15a503a2b72041aa9bb2fe9d462faabc'
                         key: {
                             name: 'sys_user'
-                            element: 'x_snc_ttt_words_per_minute_best'
+                            element: 'x_8897_ttt_words_per_minute_best'
                         }
                     },
                     {
@@ -3069,7 +3109,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -3083,10 +3123,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '17127b03a6cf44cdbd729334715bf192'
+                        key: {
+                            sys_security_acl: 'a5888138488f443fa1a806cc5d1586fc'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '17891a9cdb294b259963c6064ae49f22'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'user'
                             language: 'en'
                         }
@@ -3151,7 +3204,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '18e6285990c6460caa97d21e8982f2e7'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'lesson'
                         }
                     },
@@ -3231,7 +3284,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '1b796cd5dca047a084d8f1e7dec2f8d2'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'user'
                         }
                     },
@@ -3251,7 +3304,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -3316,7 +3369,7 @@ declare global {
                         table: 'sys_choice_set'
                         id: '1f078b72b08f4397b38feecbff39c0ee'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flag_reason'
                         }
                     },
@@ -3324,7 +3377,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '1f145d584bf2473f8bd8cd1b2fde8095'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'elapsed_ms'
                         }
                     },
@@ -3344,7 +3397,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -3353,7 +3406,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '1fe77c08abd54722a240601f634c3ef6'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'target_net_wpm'
                         }
                     },
@@ -3426,7 +3479,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '2107adb7ef8f4be8b44bdf3e1ca797b2'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'net_wpm'
                             language: 'en'
                         }
@@ -3483,7 +3536,7 @@ declare global {
                         table: 'sys_user_role'
                         id: '21de3df4867a456fbede0d2321b9402a'
                         key: {
-                            name: 'x_snc_ttt.user'
+                            name: 'x_8897_ttt.user'
                         }
                     },
                     {
@@ -3538,7 +3591,7 @@ declare global {
                         table: 'sys_choice'
                         id: '23fcc2333a9d4e3dab7b13f2de5db8a7'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'bottom_row'
                             language: 'en'
@@ -3641,7 +3694,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -3739,7 +3792,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '2c6e15c45aeb43669358446bbd1596c5'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'active'
                             language: 'en'
                         }
@@ -3772,7 +3825,7 @@ declare global {
                         table: 'sys_choice'
                         id: '2d3061ca58374b89ad8f9a6651c6f83c'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                             value: 'abandoned'
                             language: 'en'
@@ -3955,7 +4008,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -4133,7 +4186,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '35a4e183add24b97bfc055f4fc0b9742'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'text'
                             language: 'en'
                         }
@@ -4204,6 +4257,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '384b56e38c994cf6ad7dcaf31001be4e'
+                        key: {
+                            sys_security_acl: '38ce757823a542aa8a2c1c1bec3548ac'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_variable_value'
                         id: '3887deea96cd40fda8d21cf434e85d2f'
                         key: {
@@ -4223,7 +4289,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '38e083ee755d41dcbbea603592f76763'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'text'
                             language: 'en'
                         }
@@ -4248,7 +4314,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '39848198b4354fe0bd808b915d2db1f9'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'active'
                             language: 'en'
                         }
@@ -4339,7 +4405,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '3c0f7e564ff44bc1bd275a6efb100b31'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'custom_passage'
                             language: 'en'
                         }
@@ -4421,7 +4487,7 @@ declare global {
                         table: 'sys_index'
                         id: '3eee2637d2464261a6a4de24d220468a'
                         key: {
-                            logical_table_name: 'x_snc_ttt_attempt'
+                            logical_table_name: 'x_8897_ttt_attempt'
                             col_name_string: 'user,mode,state,completed_on'
                         }
                     },
@@ -4502,7 +4568,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '40fd588b87d9447a9888a8a8f29a8ed8'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'started_on'
                             language: 'en'
                         }
@@ -4527,7 +4593,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '41c94c8b1722435391308d85140a5de7'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'hits'
                         }
                     },
@@ -4719,7 +4785,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '46d766aef6384fbfa883745969493795'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passage_title'
                         }
                     },
@@ -4744,9 +4810,22 @@ declare global {
                         table: 'sys_documentation'
                         id: '47be8a1528fb4a129158ef728f593b67'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'title'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '47c41a2e354140c38bb474d6bf488e9c'
+                        key: {
+                            sys_security_acl: '241696f5d887472fbb1aaf7e47671fa2'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -4805,7 +4884,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -4903,7 +4982,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '4cc870febe8048ab86a36f3684e73253'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'text'
                         }
                     },
@@ -4967,7 +5046,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '4f11309c7b70436591d92015e1a55839'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                         }
                     },
@@ -4975,7 +5054,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '4fda12ef488e428882c4919378c15f2d'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passage_text'
                         }
                     },
@@ -4999,7 +5078,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '511df4812b304f7a9adbd045882fc7f8'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                             language: 'en'
                         }
@@ -5024,7 +5103,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '5176d596922f449bbc5020c1cdc9b588'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'NULL'
                         }
                     },
@@ -5153,7 +5232,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '5486eba297bd4d4198d296ffa6b6896f'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'NULL'
                         }
                     },
@@ -5217,7 +5296,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: '55eb76daf7a64c3bb0358762867e1b8b'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                         }
                     },
                     {
@@ -5329,7 +5408,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '58d4142da9b4494db5951cf8adbf461f'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'errors'
                             language: 'en'
                         }
@@ -5354,7 +5433,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '5aa2bbc14f744eaeb2d91e5917f7f719'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'gross_wpm'
                         }
                     },
@@ -5555,7 +5634,7 @@ declare global {
                         table: 'sys_choice_set'
                         id: '5fdbf4e6045341a3a94372e759a4fdf8'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                         }
                     },
@@ -5575,7 +5654,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -5641,7 +5720,7 @@ declare global {
                         table: 'sys_choice'
                         id: '612b91416dc1420badb856e8a5f82fa4'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'numbers'
                             language: 'en'
@@ -5781,7 +5860,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '6511b24acef94b609e79f367f44910ee'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'text'
                         }
                     },
@@ -5821,7 +5900,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '65b52a39b204465ab40bc8de8823201e'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'user'
                             language: 'en'
                         }
@@ -5850,7 +5929,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -5870,13 +5949,13 @@ declare global {
                             role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                             contains: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -5934,7 +6013,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '6793b7e21b6b4144b68cf6d112ece395'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'net_wpm'
                         }
                     },
@@ -5954,7 +6033,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -5967,7 +6046,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -5986,6 +6065,19 @@ declare global {
                         key: {
                             document_key: '41dbe265ee614012bd349af23b8919c1'
                             variable: '42f2564b73031300440211d8faf6a777'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '697d41be93e54ccc8dab2c8c25e45cb7'
+                        key: {
+                            sys_security_acl: '54f9903608454b50b26d8e7f9cb9b5dc'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -6008,7 +6100,7 @@ declare global {
                         table: 'sys_choice'
                         id: '69bf4d38a97d45b79a2a4433b4681622'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                             value: 'lesson'
                             language: 'en'
@@ -6075,7 +6167,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '6bbeb478a262417c8dcbc80037cf9c4b'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passed'
                             language: 'en'
                         }
@@ -6156,7 +6248,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '6de0f77e3a044b70aa8c23f9776d54b7'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'key_char'
                         }
                     },
@@ -6180,7 +6272,7 @@ declare global {
                         table: 'sys_choice'
                         id: '6e987763e676434cbb4c923d5a300bd9'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'sentences'
                             language: 'en'
@@ -6256,7 +6348,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: '6fd8a99490294619854c05f10e62ec5b'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                         }
                     },
                     {
@@ -6303,7 +6395,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '720c2cb195cc4007867ac4484f3d3b49'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'order'
                         }
                     },
@@ -6409,7 +6501,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '745cc7161e614f81b22d01ca9f79f2a6'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'gross_wpm'
                             language: 'en'
                         }
@@ -6472,6 +6564,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '76aac3bd6ffb4f08889914b4feaeb8f7'
+                        key: {
+                            sys_security_acl: '64b26edd773d4c7aabe5ded7aafe9dbb'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_atf_test_suite_test'
                         id: '77e716efaf484ab7a69cc2ac3aec6716'
                         key: {
@@ -6483,7 +6588,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '77fcf6e71fe941469aeeaefcea369bf6'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'typed_chars'
                             language: 'en'
                         }
@@ -6516,7 +6621,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '7a09922fdba34f2d8a1f6902323d565f'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passage_text'
                             language: 'en'
                         }
@@ -6597,7 +6702,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '7cb030305d5146c69ebfa7a57932a265'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'accuracy'
                         }
                     },
@@ -6702,7 +6807,7 @@ declare global {
                         table: 'sys_index'
                         id: '7ec808dd7d8640b7af9a783e4daddadc'
                         key: {
-                            logical_table_name: 'x_snc_ttt_attempt'
+                            logical_table_name: 'x_8897_ttt_attempt'
                             col_name_string: 'user,lesson,passed'
                         }
                     },
@@ -6722,7 +6827,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -6776,7 +6881,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -6881,7 +6986,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '840106e5c41c4d2993782f34630b02c6'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'user'
                             language: 'en'
                         }
@@ -6970,7 +7075,7 @@ declare global {
                         table: 'sys_choice'
                         id: '8746d0a802dd421db6e3c532ee5d9eb5'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                             value: 'custom'
                             language: 'en'
@@ -6997,7 +7102,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: '878d6423b1304b07b8d074f4070d3a4a'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                         }
                     },
                     {
@@ -7008,7 +7113,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -7071,6 +7176,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '88a8c856fed04ae1b6a7a2d750f179bb'
+                        key: {
+                            sys_security_acl: 'd291a1c50f4a4333a1886cd642e81b70'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_variable_value'
                         id: '88c50664e59443d98392fff7d5d85e0a'
                         key: {
@@ -7114,7 +7232,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: '8978ec45d05d47179b5c17e0ec096e39'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                         }
                     },
                     {
@@ -7137,7 +7255,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '89c866f24e8b4eb885ba7bf9f31c8fc7'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'title'
                         }
                     },
@@ -7157,7 +7275,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -7231,14 +7349,14 @@ declare global {
                         table: 'sys_user_role'
                         id: '8b6fe842349a42b888efc394b52724f5'
                         key: {
-                            name: 'x_snc_ttt.admin'
+                            name: 'x_8897_ttt.admin'
                         }
                     },
                     {
                         table: 'sys_documentation'
                         id: '8b77ec57a87e4924acec13ec886ec111'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'keystrokes'
                             language: 'en'
                         }
@@ -7303,7 +7421,7 @@ declare global {
                         table: 'sys_db_object'
                         id: '8d5f85bd4f884018b378b71b7df71c69'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                         }
                     },
                     {
@@ -7322,7 +7440,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -7444,7 +7562,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '8ef46d485b554b709f7b3b5e8ed087d1'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'misses'
                         }
                     },
@@ -7619,7 +7737,7 @@ declare global {
                         table: 'sys_choice'
                         id: '94281f2e08f74289874070c2cf098207'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                             value: 'speed_test'
                             language: 'en'
@@ -7742,7 +7860,7 @@ declare global {
                         table: 'sys_db_object'
                         id: '9695a4cb2c9747d88dfef328959b8640'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                         }
                     },
                     {
@@ -7813,7 +7931,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '981d77dbdfea47ddb32d5e8195119e29'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passed'
                         }
                     },
@@ -7825,7 +7943,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -7890,7 +8008,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '99c211fea5944ff98876c393cb441d5f'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'target_net_wpm'
                             language: 'en'
                         }
@@ -7957,7 +8075,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '9b022f40f6e0423b82aac24b8098e8d7'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -8015,7 +8133,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '9cd0410e899a4a1c8b775e9f46da0d09'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'active'
                         }
                     },
@@ -8039,7 +8157,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '9d8a789821ff4e59a9732199be6c3701'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'custom_passage'
                         }
                     },
@@ -8047,7 +8165,7 @@ declare global {
                         table: 'sys_documentation'
                         id: '9da76f0a184f4d2aa65da96f5ef2c262'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'focus_keys'
                             language: 'en'
                         }
@@ -8073,7 +8191,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: '9df86b04adc940fc8e29fe410c56becc'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'focus_keys'
                         }
                     },
@@ -8290,7 +8408,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'a2f490191472443a9ffc771aa8e8bc26'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'user'
                         }
                     },
@@ -8402,7 +8520,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'a5490de133fa46209618ecf98767a482'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'lesson'
                             language: 'en'
                         }
@@ -8435,7 +8553,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'a6285fc5879348d19b5e2e97c8c7f5c8'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flagged'
                             language: 'en'
                         }
@@ -8458,13 +8576,26 @@ declare global {
                     },
                     {
                         table: 'sys_security_acl_role'
+                        id: 'a6b12914c90c42bf8ef25a801cc905fb'
+                        key: {
+                            sys_security_acl: '1eab95ebce4c4999afc6e2333ce49208'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
                         id: 'a6c6ba000fd74b5cacd06057275d7856'
                         key: {
                             sys_security_acl: 'bc5ff66c7a13467693a5a257ff76cfc4'
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -8514,7 +8645,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'a833173e250c44a48053f72b7f9e1a08'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'elapsed_ms'
                             language: 'en'
                         }
@@ -8527,7 +8658,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -8601,7 +8732,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'aacc5d6aedec475bb40f56c108b26a9d'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'started_on'
                         }
                     },
@@ -8634,7 +8765,7 @@ declare global {
                         table: 'sys_db_object'
                         id: 'abe68de19cfc4d02ac7d84d5583f0742'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                         }
                     },
                     {
@@ -8666,7 +8797,7 @@ declare global {
                         table: 'sys_choice'
                         id: 'acf07a558afe4d3c8cc9c3a49510611c'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                             value: 'completed'
                             language: 'en'
@@ -8701,7 +8832,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'ad5a1dbf46a94fa6b138f85fd37cc53f'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             language: 'en'
                         }
@@ -8735,7 +8866,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'ae406fd3743147b6b8e7820b726561c4'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'title'
                         }
                     },
@@ -8759,7 +8890,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'af30fa7c0b564e42a0b45d2f6d2610e4'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'key_char'
                             language: 'en'
                         }
@@ -8768,7 +8899,7 @@ declare global {
                         table: 'sys_index'
                         id: 'af5d14f16a67421fb99cb0fdc1a343cd'
                         key: {
-                            logical_table_name: 'x_snc_ttt_lesson'
+                            logical_table_name: 'x_8897_ttt_lesson'
                             col_name_string: 'active,order'
                         }
                     },
@@ -8820,7 +8951,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -8885,7 +9016,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'b3deca7ff9f44e48878244fd74650d1a'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'typed_chars'
                         }
                     },
@@ -8917,7 +9048,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'b627a33befc34cc198a10e7033964f87'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flag_reason'
                             language: 'en'
                         }
@@ -8999,7 +9130,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'b8790bd1d4f34864b1abd38702e94c01'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'attempt'
                         }
                     },
@@ -9015,7 +9146,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'b901520cca35453ab3a8643783a0e2dc'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flag_reason'
                         }
                     },
@@ -9101,7 +9232,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -9151,7 +9282,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'bd8b06bcd8364cc4ae22eb5520c43e74'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'order'
                             language: 'en'
                         }
@@ -9172,7 +9303,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -9181,7 +9312,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'bf3842a80d49451d96fd520674911bd9'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'misses'
                             language: 'en'
                         }
@@ -9238,7 +9369,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'c0ab72305f9949279f5a4c8ac0f36ef4'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                         }
                     },
@@ -9275,7 +9406,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -9325,7 +9456,7 @@ declare global {
                         table: 'ua_table_licensing_config'
                         id: 'c3b1a44116cb438fb786b92d874c4e37'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                         }
                     },
                     {
@@ -9478,7 +9609,7 @@ declare global {
                         table: 'sys_choice'
                         id: 'c67eee2b3c53435990fe4ce05533e220'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'top_row'
                             language: 'en'
@@ -9539,7 +9670,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'c9080ebba45642f7ac2b01fd328717a0'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'personal_best'
                             language: 'en'
                         }
@@ -9716,7 +9847,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'ce4f56c369574995b0f9d23f4ba3bd5b'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'personal_best'
                         }
                     },
@@ -9773,7 +9904,7 @@ declare global {
                         table: 'sys_choice'
                         id: 'cfec014b1148419f80b1fd9277158b2b'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'unit'
                             value: 'punctuation'
                             language: 'en'
@@ -9848,7 +9979,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'd152ab49bfde44748d29923318321e75'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'missed_keystrokes'
                         }
                     },
@@ -9860,7 +9991,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -9885,7 +10016,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'd249a5300e714c709d44e580d9fb494a'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'min_accuracy'
                         }
                     },
@@ -9942,7 +10073,7 @@ declare global {
                         table: 'sys_choice_set'
                         id: 'd4330e7f8bfb4af6a8ad6631a655967e'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                         }
                     },
@@ -10015,7 +10146,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd673149fb0244f3cb15a45109da0c130'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -10024,7 +10155,7 @@ declare global {
                         table: 'sys_choice'
                         id: 'd695caaf007d425f8fda4626cb920bf4'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flag_reason'
                             value: 'uniform_intervals'
                             language: 'en'
@@ -10035,7 +10166,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd6d97d8500924528bbe3ac3d7c818ec5'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'text'
                             language: 'en'
                         }
@@ -10052,7 +10183,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd7230631e0d741599bb01c1a8889e1de'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'missed_keystrokes'
                             language: 'en'
                         }
@@ -10061,7 +10192,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'd738d4b68a03472eb005bac57ad575ab'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'completed_on'
                         }
                     },
@@ -10101,7 +10232,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd7a08c39fe184553bdc1783301c58083'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -10180,6 +10311,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'd8a4823f4a9e470c995ed6019c4a8a34'
+                        key: {
+                            sys_security_acl: '48cb9ecb14d94961a9d7ca63026d5612'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_variable_value'
                         id: 'd8dd5c0f307e4fa38892f73709791518'
                         key: {
@@ -10191,7 +10335,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'd94f4043cd7d4959bd8bcc3ae5259015'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -10224,7 +10368,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'da75ed756f344117adda2b1abcdbfb88'
                         key: {
-                            name: 'x_snc_ttt_custom_passage'
+                            name: 'x_8897_ttt_custom_passage'
                             element: 'NULL'
                             language: 'en'
                         }
@@ -10290,7 +10434,7 @@ declare global {
                         id: 'dcc10e8b84464e338533c1f9c7eb206a'
                         key: {
                             name: 'sys_user'
-                            element: 'x_snc_ttt_words_per_minute_latest'
+                            element: 'x_8897_ttt_words_per_minute_latest'
                         }
                     },
                     {
@@ -10415,7 +10559,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -10465,7 +10609,7 @@ declare global {
                         id: 'e2ec830ea1c2468dbb576f986181a5b3'
                         key: {
                             name: 'sys_user'
-                            element: 'x_snc_ttt_words_per_minute_latest'
+                            element: 'x_8897_ttt_words_per_minute_latest'
                             language: 'en'
                         }
                     },
@@ -10506,7 +10650,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'e4594092cbc4448da97da2098b88010d'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'errors'
                         }
                     },
@@ -10539,7 +10683,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'e4c6465a2f514041a0a387dc825ee92c'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'hits'
                             language: 'en'
                         }
@@ -10564,8 +10708,21 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'e53f5128c0934a559c4b775ac5ff8546'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'user'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'e59c2d8116df46229f0402de6f9fd57e'
+                        key: {
+                            sys_security_acl: 'b0e17eba92b1484eb6111332d651dbf6'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -10580,7 +10737,7 @@ declare global {
                         table: 'sys_index'
                         id: 'e60104b30c9d4c5cbbb379de66d508ea'
                         key: {
-                            logical_table_name: 'x_snc_ttt_custom_passage'
+                            logical_table_name: 'x_8897_ttt_custom_passage'
                             col_name_string: 'user,sys_updated_on'
                         }
                     },
@@ -10644,7 +10801,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'e6b779e0d5f747c380f3ce0e072655e9'
                         key: {
-                            name: 'x_snc_ttt_passage'
+                            name: 'x_8897_ttt_passage'
                             element: 'NULL'
                         }
                     },
@@ -10680,7 +10837,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -10746,7 +10903,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'e9cdf2da5faa4505b8fad398377c2688'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'state'
                             language: 'en'
                         }
@@ -10771,7 +10928,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'ea7a4a01055b49bf8541f5eedb1c2060'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'keystrokes'
                         }
                     },
@@ -10787,7 +10944,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'eaa7eb71ba254dffb60fc22eb43de8af'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'NULL'
                         }
                     },
@@ -10831,7 +10988,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -10932,7 +11089,7 @@ declare global {
                             sys_user_role: {
                                 id: '21de3df4867a456fbede0d2321b9402a'
                                 key: {
-                                    name: 'x_snc_ttt.user'
+                                    name: 'x_8897_ttt.user'
                                 }
                             }
                         }
@@ -10997,7 +11154,7 @@ declare global {
                         table: 'sys_index'
                         id: 'ef8cd1630d8d4a14ae89ee28474dd7c1'
                         key: {
-                            logical_table_name: 'x_snc_ttt_attempt_key'
+                            logical_table_name: 'x_8897_ttt_attempt_key'
                             col_name_string: 'user,key_char'
                         }
                     },
@@ -11037,7 +11194,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'f0fd0c7b4650425480cb7e54c43f0190'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'duration_seconds'
                             language: 'en'
                         }
@@ -11054,7 +11211,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'f1d85806dbf64080895750ec7b6c0947'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'mode'
                         }
                     },
@@ -11122,7 +11279,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -11139,7 +11296,7 @@ declare global {
                         table: 'sys_dictionary'
                         id: 'f4a7b27ba87e4415a38cd727f1390b75'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'duration_seconds'
                         }
                     },
@@ -11192,7 +11349,7 @@ declare global {
                             sys_user_role: {
                                 id: '8b6fe842349a42b888efc394b52724f5'
                                 key: {
-                                    name: 'x_snc_ttt.admin'
+                                    name: 'x_8897_ttt.admin'
                                 }
                             }
                         }
@@ -11356,7 +11513,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'f99c4b4f9e9b4f73b33b4f0fcd53901b'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'passage_title'
                             language: 'en'
                         }
@@ -11419,6 +11576,19 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: 'fa99d3669da84a22a06996d706a33790'
+                        key: {
+                            sys_security_acl: '15049ee2e6934025b7390ff2e7abb01a'
+                            sys_user_role: {
+                                id: '21de3df4867a456fbede0d2321b9402a'
+                                key: {
+                                    name: 'x_8897_ttt.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_atf_test_suite_test'
                         id: 'fabc5c54d16d422683795a4c5952f669'
                         key: {
@@ -11454,7 +11624,7 @@ declare global {
                         table: 'sys_choice'
                         id: 'fb657fb83ba84a5e915785531924ab0a'
                         key: {
-                            name: 'x_snc_ttt_attempt'
+                            name: 'x_8897_ttt_attempt'
                             element: 'flag_reason'
                             value: 'too_fast'
                             language: 'en'
@@ -11505,7 +11675,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'fc730422998945eebf28a6dffb8eab20'
                         key: {
-                            name: 'x_snc_ttt_lesson'
+                            name: 'x_8897_ttt_lesson'
                             element: 'title'
                             language: 'en'
                         }
@@ -11594,7 +11764,7 @@ declare global {
                         table: 'sys_documentation'
                         id: 'ffad6fc7b8db441abbf61e70ab856d7e'
                         key: {
-                            name: 'x_snc_ttt_attempt_key'
+                            name: 'x_8897_ttt_attempt_key'
                             element: 'attempt'
                             language: 'en'
                         }

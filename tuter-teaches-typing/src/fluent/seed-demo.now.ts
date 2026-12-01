@@ -7,7 +7,7 @@ const SYSTEM_ADMINISTRATOR = '6816f79cc0a8016401c5a33be04be441'
 Record({
     $id: Now.ID['demo_custom_passage_01'],
     $meta: { installMethod: 'demo' },
-    table: 'x_snc_ttt_custom_passage',
+    table: 'x_8897_ttt_custom_passage',
     data: {
         user: SYSTEM_ADMINISTRATOR,
         title: "Practice: my favorite recipe",
@@ -18,7 +18,7 @@ Record({
 Record({
     $id: Now.ID['demo_custom_passage_02'],
     $meta: { installMethod: 'demo' },
-    table: 'x_snc_ttt_custom_passage',
+    table: 'x_8897_ttt_custom_passage',
     data: {
         user: SYSTEM_ADMINISTRATOR,
         title: "Practice: a short note",

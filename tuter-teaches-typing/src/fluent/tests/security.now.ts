@@ -290,7 +290,7 @@ export const atf_wpm_se_07 = Test(
     {
         $id: Now.ID['atf_wpm_se_07'],
         name: "WPM-SE-07 No role",
-        description: "As a user without x_snc_ttt.user, every service method returns no_role, a lesson query returns no rows, and no attempt rows are created (B8 #11).",
+        description: "As a user without x_8897_ttt.user, every service method returns no_role, a lesson query returns no rows, and no attempt rows are created (B8 #11).",
         active: true,
         failOnServerError: true,
     },

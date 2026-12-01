@@ -1,6 +1,6 @@
 /**
  * Road trip: the highway simulation and renderer behind the driving view of
- * the speed test (x-snc-ttt-road-trip).
+ * the speed test (x-8897-ttt-road-trip).
  *
  * Plain JavaScript with no DOM access outside the draw methods, so it is safe
  * to import during SSR and runs under Node for tests.

@@ -5,7 +5,7 @@ import { ScriptInclude } from '@servicenow/sdk/core'
 export const wpmAttemptService = ScriptInclude({
     $id: Now.ID['si_wpm_attempt_service'],
     name: 'WpmAttemptService',
-    apiName: 'x_snc_ttt.WpmAttemptService',
+    apiName: 'x_8897_ttt.WpmAttemptService',
     accessibleFrom: 'package_private',
     active: true,
     description:

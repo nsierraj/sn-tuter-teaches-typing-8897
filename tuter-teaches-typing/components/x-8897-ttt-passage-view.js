@@ -15,7 +15,7 @@ import { AIUXElement } from '@servicenow/aiux/aiux-components-core';
  * never relies on color alone: mistakes are underlined and the cursor is an
  * outlined block, including in forced-colors mode (B7.8).
  */
-@customElement('x-snc-ttt-passage-view')
+@customElement('x-8897-ttt-passage-view')
 export default class PassageView extends AIUXElement {
   static properties = {
     text: { type: String },

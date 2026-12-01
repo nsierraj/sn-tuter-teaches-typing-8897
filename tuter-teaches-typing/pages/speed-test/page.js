@@ -3,7 +3,7 @@ import { customElement } from 'lit/decorators.js';
 import { AIUXElement, decorators } from '@servicenow/aiux/aiux-components-core';
 import { i18n } from '@servicenow/aiux/aiux-services';
 import setDocumentTitle from '../../utils/document-title.js';
-import '../../widgets/x-snc-ttt-typing-session/index.js';
+import '../../widgets/x-8897-ttt-typing-session/index.js';
 
 const { acl } = decorators;
 
@@ -11,8 +11,8 @@ const { acl } = decorators;
  * /speed-test (APPLICATION_SPEC B3.3): a timed test of 1, 2, 3 or 5 minutes on
  * a random passage. Completed timed rounds update the player's profile WPM.
  */
-@customElement('x-snc-ttt-speed-test-page')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@customElement('x-8897-ttt-speed-test-page')
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 export default class SpeedTestPage extends AIUXElement {
   static styles = css`
     :host {
@@ -36,7 +36,7 @@ export default class SpeedTestPage extends AIUXElement {
           )}
         </p>
       </header>
-      <x-snc-ttt-typing-session mode="speed_test" duration="60"></x-snc-ttt-typing-session>
+      <x-8897-ttt-typing-session mode="speed_test" duration="60"></x-8897-ttt-typing-session>
     </div>`;
   }
 }

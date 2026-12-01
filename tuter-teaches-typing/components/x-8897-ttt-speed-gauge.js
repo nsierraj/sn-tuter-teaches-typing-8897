@@ -22,7 +22,7 @@ function point(value, radius) {
  * live bar shows the same number as text. The needle sweeps, or jumps when the
  * user prefers reduced motion (B7.6).
  */
-@customElement('x-snc-ttt-speed-gauge')
+@customElement('x-8897-ttt-speed-gauge')
 export default class SpeedGauge extends AIUXElement {
   static properties = {
     value: { type: Number },

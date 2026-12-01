@@ -7,7 +7,7 @@ import { Record } from '@servicenow/sdk/core'
 
 Record({
     $id: Now.ID['seed_lesson_01'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Home row: A S D F",
         unit: 'home_row',
@@ -22,7 +22,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_02'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Home row: J K L ;",
         unit: 'home_row',
@@ -37,7 +37,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_03'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Home row: reaching G and H",
         unit: 'home_row',
@@ -52,7 +52,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_04'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Home row review",
         unit: 'home_row',
@@ -67,7 +67,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_05'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Top row: E and I",
         unit: 'top_row',
@@ -82,7 +82,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_06'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Top row: R and U",
         unit: 'top_row',
@@ -97,7 +97,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_07'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Top row: T and Y",
         unit: 'top_row',
@@ -112,7 +112,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_08'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Top row: W O Q P",
         unit: 'top_row',
@@ -127,7 +127,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_09'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Bottom row: C and N",
         unit: 'bottom_row',
@@ -142,7 +142,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_10'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Bottom row: V and M",
         unit: 'bottom_row',
@@ -157,7 +157,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_11'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Bottom row: B, comma and period",
         unit: 'bottom_row',
@@ -172,7 +172,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_12'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Bottom row: X, Z and slash",
         unit: 'bottom_row',
@@ -187,7 +187,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_13'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Numbers: 1 2 3 4 5",
         unit: 'numbers',
@@ -202,7 +202,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_14'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Numbers: 6 7 8 9 0",
         unit: 'numbers',
@@ -217,7 +217,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_15'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Numbers in context",
         unit: 'numbers',
@@ -232,7 +232,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_16'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Numbers review",
         unit: 'numbers',
@@ -247,7 +247,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_17'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Capital letters with Shift",
         unit: 'punctuation',
@@ -262,7 +262,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_18'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Question and exclamation marks",
         unit: 'punctuation',
@@ -277,7 +277,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_19'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Quotes and apostrophes",
         unit: 'punctuation',
@@ -292,7 +292,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_20'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Colons, semicolons, hyphens and parentheses",
         unit: 'punctuation',
@@ -307,7 +307,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_21'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Sentences: a morning walk",
         unit: 'sentences',
@@ -322,7 +322,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_22'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Sentences: the library",
         unit: 'sentences',
@@ -337,7 +337,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_23'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Sentences: building a habit",
         unit: 'sentences',
@@ -352,7 +352,7 @@ Record({
 
 Record({
     $id: Now.ID['seed_lesson_24'],
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     data: {
         title: "Sentences: the final lesson",
         unit: 'sentences',

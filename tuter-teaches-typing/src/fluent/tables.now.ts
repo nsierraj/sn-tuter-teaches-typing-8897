@@ -13,8 +13,8 @@ import {
 // audited; the high-volume attempt logs are not. No table accepts web-service
 // calls: every read and write goes through the widgets and WpmAttemptService.
 
-export const x_snc_ttt_lesson = Table({
-    name: 'x_snc_ttt_lesson',
+export const x_8897_ttt_lesson = Table({
+    name: 'x_8897_ttt_lesson',
     label: 'Lesson',
     display: 'title',
     audit: true,
@@ -50,11 +50,11 @@ export const x_snc_ttt_lesson = Table({
         }),
         active: BooleanColumn({ label: 'Active', default: true }),
     },
-    index: [{ name: 'x_snc_ttt_lesson_active_order', element: ['active', 'order'], unique: false }],
+    index: [{ name: 'x_8897_ttt_lesson_active_order', element: ['active', 'order'], unique: false }],
 })
 
-export const x_snc_ttt_passage = Table({
-    name: 'x_snc_ttt_passage',
+export const x_8897_ttt_passage = Table({
+    name: 'x_8897_ttt_passage',
     label: 'Speed-test passage',
     display: 'title',
     audit: true,
@@ -68,8 +68,8 @@ export const x_snc_ttt_passage = Table({
     },
 })
 
-export const x_snc_ttt_custom_passage = Table({
-    name: 'x_snc_ttt_custom_passage',
+export const x_8897_ttt_custom_passage = Table({
+    name: 'x_8897_ttt_custom_passage',
     label: 'Custom passage',
     display: 'title',
     audit: false,
@@ -87,13 +87,13 @@ export const x_snc_ttt_custom_passage = Table({
         title: StringColumn({ label: 'Title', mandatory: true, maxLength: 80 }),
         text: StringColumn({ label: 'Text', mandatory: true, maxLength: 4000 }),
     },
-    index: [{ name: 'x_snc_ttt_custom_passage_user_updated', element: ['user', 'sys_updated_on'], unique: false }],
+    index: [{ name: 'x_8897_ttt_custom_passage_user_updated', element: ['user', 'sys_updated_on'], unique: false }],
 })
 
 // Player-owned, system-scored. Players create attempts through the widget;
 // every later write (state, scores) comes from WpmAttemptService.
-export const x_snc_ttt_attempt = Table({
-    name: 'x_snc_ttt_attempt',
+export const x_8897_ttt_attempt = Table({
+    name: 'x_8897_ttt_attempt',
     label: 'Attempt',
     display: 'passage_title',
     audit: false,
@@ -119,10 +119,10 @@ export const x_snc_ttt_attempt = Table({
                 custom: { label: 'Custom', sequence: 30 },
             },
         }),
-        lesson: ReferenceColumn({ label: 'Lesson', referenceTable: 'x_snc_ttt_lesson', cascadeRule: 'clear' }),
+        lesson: ReferenceColumn({ label: 'Lesson', referenceTable: 'x_8897_ttt_lesson', cascadeRule: 'clear' }),
         custom_passage: ReferenceColumn({
             label: 'Custom passage',
-            referenceTable: 'x_snc_ttt_custom_passage',
+            referenceTable: 'x_8897_ttt_custom_passage',
             cascadeRule: 'clear',
         }),
         passage_title: StringColumn({ label: 'Passage title', maxLength: 80 }),
@@ -164,19 +164,19 @@ export const x_snc_ttt_attempt = Table({
     },
     index: [
         {
-            name: 'x_snc_ttt_attempt_user_mode_state',
+            name: 'x_8897_ttt_attempt_user_mode_state',
             element: ['user', 'mode', 'state', 'completed_on'],
             unique: false,
         },
-        { name: 'x_snc_ttt_attempt_user_lesson', element: ['user', 'lesson', 'passed'], unique: false },
+        { name: 'x_8897_ttt_attempt_user_lesson', element: ['user', 'lesson', 'passed'], unique: false },
     ],
 })
 
 // Per-key hit/miss counts for completed, unflagged attempts (written by the
 // service only). key_char holds the lowercased expected character, or
 // "space"; it is 8 characters wide so "space" fits.
-export const x_snc_ttt_attempt_key = Table({
-    name: 'x_snc_ttt_attempt_key',
+export const x_8897_ttt_attempt_key = Table({
+    name: 'x_8897_ttt_attempt_key',
     label: 'Attempt key statistic',
     display: 'key_char',
     audit: false,
@@ -186,7 +186,7 @@ export const x_snc_ttt_attempt_key = Table({
     schema: {
         attempt: ReferenceColumn({
             label: 'Attempt',
-            referenceTable: 'x_snc_ttt_attempt',
+            referenceTable: 'x_8897_ttt_attempt',
             mandatory: true,
             cascadeRule: 'delete',
         }),
@@ -195,5 +195,5 @@ export const x_snc_ttt_attempt_key = Table({
         hits: IntegerColumn({ label: 'Hits', default: 0 }),
         misses: IntegerColumn({ label: 'Misses', default: 0 }),
     },
-    index: [{ name: 'x_snc_ttt_attempt_key_user_key', element: ['user', 'key_char'], unique: false }],
+    index: [{ name: 'x_8897_ttt_attempt_key_user_key', element: ['user', 'key_char'], unique: false }],
 })

@@ -4,13 +4,13 @@ import { AIUXElement, decorators } from '@servicenow/aiux/aiux-components-core';
 import { i18n } from '@servicenow/aiux/aiux-services';
 import setDocumentTitle from '../../utils/document-title.js';
 import productName from '../../utils/product-name.js';
-import '../../widgets/x-snc-ttt-dashboard/index.js';
+import '../../widgets/x-8897-ttt-dashboard/index.js';
 
 const { acl } = decorators;
 
 // /home shows personal stats, so it needs the player role too (A5.7).
-@customElement('x-snc-ttt-home-page')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@customElement('x-8897-ttt-home-page')
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 export default class HomePage extends AIUXElement {
   static styles = css`
     :host {
@@ -40,7 +40,7 @@ export default class HomePage extends AIUXElement {
           )}
         </p>
       </header>
-      <x-snc-ttt-dashboard base-path=${basePath}></x-snc-ttt-dashboard>
+      <x-8897-ttt-dashboard base-path=${basePath}></x-8897-ttt-dashboard>
     </div>`;
   }
 }

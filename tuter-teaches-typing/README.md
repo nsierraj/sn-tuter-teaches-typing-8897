@@ -6,7 +6,7 @@ The speed test can be played as a driving game, after the one in *Mavis Beacon T
 
 ![The Speed test driving game: a highway seen from the driver's seat, with road works and traffic cones ahead, bug splats on the windscreen, a car in the rear-view mirror, and a dashboard showing the passage being typed, the time left, 58 WPM and 98% accuracy](docs/images/speed-test.png)
 
-It is a scoped ServiceNow application (`x_snc_ttt`), built with AIUX (Lit web components rendered on the server) and the Now SDK, with its tables, security and tests defined in code as Fluent metadata.
+It is a scoped ServiceNow application (`x_8897_ttt`), built with AIUX (Lit web components rendered on the server) and the Now SDK, with its tables, security and tests defined in code as Fluent metadata.
 
 ## Features
 
@@ -50,20 +50,20 @@ GLIDE_ORIGIN=https://<your-instance>.service-now.com
 AUTH_TOKEN=Basic <base64 of username:password>
 ```
 
-If no default SDK login is saved, `pnpm deploy` falls back to the login in `.env`.
+If no default SDK login is saved, `pnpm run deploy` falls back to the login in `.env`.
 
 ### 3. Build and deploy
 
 ```bash
 pnpm build
-pnpm deploy
+pnpm run deploy
 ```
 
 This installs the app with its tables, roles, security rules, seed lessons and passages, and ATF tests. `pnpm deploy:reinstall` uninstalls and reinstalls it if the instance has drifted from the code.
 
 ### 4. Give people access
 
-Add players to the **Abel Tuter Teaches Typing Players** group, which grants the `x_snc_ttt.user` role. Content admins also need `x_snc_ttt.admin`, which lets them manage lessons and passages and see every player's attempts. Without a role, the app shows a "no access" message.
+Add players to the **Abel Tuter Teaches Typing Players** group, which grants the `x_8897_ttt.user` role. Content admins also need `x_8897_ttt.admin`, which lets them manage lessons and passages and see every player's attempts. Without a role, the app shows a "no access" message.
 
 ### 5. Play
 
@@ -83,7 +83,7 @@ This serves the app locally against your instance at `http://localhost/aiux/tute
 | --- | --- |
 | `pnpm dev` | Runs the local dev server against your instance. |
 | `pnpm build` | Builds the app and its metadata into `dist/` and `target/`. |
-| `pnpm deploy` | Installs or updates the app on your instance. |
+| `pnpm run deploy` | Installs or updates the app on your instance. |
 | `pnpm deploy:reinstall` | Uninstalls and reinstalls the app. |
 | `pnpm test` | Runs the local tests (scoring, widget server scripts, driving game). |
 | `pnpm lint` | Checks style and AIUX rules; must report zero findings. |
@@ -98,7 +98,7 @@ tuter-teaches-typing/
 ├── theme.js              Olive, lime and cream theme
 ├── pages/                One Lit page per route: home, lessons, speed-test, custom, history
 ├── widgets/              Self-contained widgets, each with a client and a server script
-│   └── x-snc-ttt-typing-session/   The typing session used by lessons, speed tests and custom passages
+│   └── x-8897-ttt-typing-session/   The typing session used by lessons, speed tests and custom passages
 ├── components/           Shared UI: stats cards, coach card, virtual keyboard, the driving game
 │   ├── road-sim.js       Highway simulation and renderer for the driving game
 │   ├── road-vehicle.js   Vehicle types and the driver model every car uses
@@ -126,5 +126,5 @@ JavaScript follows the [Airbnb JavaScript style guide](https://github.com/airbnb
 
 ## Documentation
 
-- [Application specification](../docs/APPLICATION_SPEC.md) and [ATF test specification](../docs/ATF_TEST_SPEC.md). They predate the final name and scope, so read "Words Per Minute" as this app and `x_snc_wpm` as `x_snc_ttt`.
+- [Application specification](../docs/APPLICATION_SPEC.md) and [ATF test specification](../docs/ATF_TEST_SPEC.md). They predate the final name and scope, so read "Words Per Minute" as this app and `x_snc_wpm` as `x_8897_ttt`.
 - [AGENTS.md](AGENTS.md): guidance for AI coding assistants working in this project.

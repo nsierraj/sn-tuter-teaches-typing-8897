@@ -5,8 +5,8 @@ import { i18n } from '@servicenow/aiux/aiux-services';
 import { navigate } from '@servicenow/aiux/aiux-client';
 import { icon } from '@servicenow/aiux/aiux-directive-icon';
 import setDocumentTitle from '../../utils/document-title.js';
-import '../../widgets/x-snc-ttt-custom-passages/index.js';
-import '../../widgets/x-snc-ttt-typing-session/index.js';
+import '../../widgets/x-8897-ttt-custom-passages/index.js';
+import '../../widgets/x-8897-ttt-typing-session/index.js';
 
 const { acl } = decorators;
 
@@ -25,8 +25,8 @@ function backToList() {
  * session for the passage in ?passage=<sys_id>. Custom attempts appear in
  * history but never unlock lessons.
  */
-@customElement('x-snc-ttt-custom-page')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@customElement('x-8897-ttt-custom-page')
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 export default class CustomPage extends AIUXElement {
   static styles = css`
     :host {
@@ -77,16 +77,16 @@ export default class CustomPage extends AIUXElement {
         ? html`<a class="aiux-link w-fit" href="${basePath}/custom">
               ${icon({ name: 'arrow-left', size: 'sm' })} ${i18n.getMessage('All passages')}
             </a>
-            <x-snc-ttt-typing-session
+            <x-8897-ttt-typing-session
               mode="custom"
               passage-id=${passageId}
               @session-exit=${backToList}
-            ></x-snc-ttt-typing-session>`
+            ></x-8897-ttt-typing-session>`
         : nothing}
       <div ?hidden=${!!passageId}>
-        <x-snc-ttt-custom-passages
+        <x-8897-ttt-custom-passages
           @passage-practice=${practicePassage}
-        ></x-snc-ttt-custom-passages>
+        ></x-8897-ttt-custom-passages>
       </div>
     </div>`;
   }

@@ -7,7 +7,7 @@
  * check, error wording and data shape. ATF calls the methods directly.
  * "Pure" methods (normalizeText, validateLog, score, chooseCoach)
  * touch no records and no clock, so tests can call them with fixed inputs.
- * Every other public method checks the x_snc_ttt.user role first and returns
+ * Every other public method checks the x_8897_ttt.user role first and returns
  * {errorCode: 'no_role'} without it.
  *
  * Written in ES5 style (var, function) for the Glide script engine.
@@ -15,13 +15,13 @@
 var WpmAttemptService = Class.create();
 
 WpmAttemptService.prototype = {
-  TABLE_LESSON: 'x_snc_ttt_lesson',
-  TABLE_PASSAGE: 'x_snc_ttt_passage',
-  TABLE_CUSTOM: 'x_snc_ttt_custom_passage',
-  TABLE_ATTEMPT: 'x_snc_ttt_attempt',
-  TABLE_ATTEMPT_KEY: 'x_snc_ttt_attempt_key',
-  ROLE_USER: 'x_snc_ttt.user',
-  ROLE_ADMIN: 'x_snc_ttt.admin',
+  TABLE_LESSON: 'x_8897_ttt_lesson',
+  TABLE_PASSAGE: 'x_8897_ttt_passage',
+  TABLE_CUSTOM: 'x_8897_ttt_custom_passage',
+  TABLE_ATTEMPT: 'x_8897_ttt_attempt',
+  TABLE_ATTEMPT_KEY: 'x_8897_ttt_attempt_key',
+  ROLE_USER: 'x_8897_ttt.user',
+  ROLE_ADMIN: 'x_8897_ttt.admin',
 
   MODES: ['lesson', 'speed_test', 'custom'],
   DURATIONS: [60, 120, 180, 300],
@@ -51,13 +51,13 @@ WpmAttemptService.prototype = {
   },
 
   PREFERENCES: {
-    showKeyboard: { name: 'x_snc_ttt.show_keyboard', fallback: true },
-    showHands: { name: 'x_snc_ttt.show_hands', fallback: true },
-    showLiveStats: { name: 'x_snc_ttt.show_live_stats', fallback: true },
-    announceErrors: { name: 'x_snc_ttt.announce_errors', fallback: false },
+    showKeyboard: { name: 'x_8897_ttt.show_keyboard', fallback: true },
+    showHands: { name: 'x_8897_ttt.show_hands', fallback: true },
+    showLiveStats: { name: 'x_8897_ttt.show_live_stats', fallback: true },
+    announceErrors: { name: 'x_8897_ttt.announce_errors', fallback: false },
     // null until the player chooses: the client then turns the driving game
     // on, unless the browser asks for reduced motion.
-    drivingView: { name: 'x_snc_ttt.driving_view', fallback: null }
+    drivingView: { name: 'x_8897_ttt.driving_view', fallback: null }
   },
 
   // ServiceNow language codes that are not valid BCP 47 tags.
@@ -1795,11 +1795,11 @@ WpmAttemptService.prototype = {
       if (!user.get(gs.getUserID())) {
         throw new Error('user not found');
       }
-      best = user.getValue('x_snc_ttt_words_per_minute_best');
+      best = user.getValue('x_8897_ttt_words_per_minute_best');
       isNewBest = best === null || best === '' || wpm > parseInt(best, 10);
-      user.setValue('x_snc_ttt_words_per_minute_latest', wpm);
+      user.setValue('x_8897_ttt_words_per_minute_latest', wpm);
       if (isNewBest) {
-        user.setValue('x_snc_ttt_words_per_minute_best', wpm);
+        user.setValue('x_8897_ttt_words_per_minute_best', wpm);
       }
       user.setWorkflow(false);
       user.autoSysFields(false);

@@ -41,7 +41,7 @@ const NOT_INSTALLED = 'Abel Tuter Teaches Typing is not installed on this instan
 const NO_ROLE = 'You need the Abel Tuter Teaches Typing player role. Contact your administrator.';
 
 /**
- * Loads a widget server script with x_snc_ttt.WpmAttemptService set to the
+ * Loads a widget server script with x_8897_ttt.WpmAttemptService set to the
  * real class, its data methods replaced by `stubs` (null leaves the app
  * uninstalled). Returns run(input, options) -> data.
  */
@@ -54,11 +54,11 @@ function widget(name, stubs) {
   return (input, options = {}) => {
     session.errors = [];
     if (stubs === null) {
-      delete sandbox.x_snc_ttt;
+      delete sandbox.x_8897_ttt;
     } else {
       const Service = function Service() {};
       Service.prototype = Object.assign(Object.create(sandbox.WpmAttemptService.prototype), stubs);
-      sandbox.x_snc_ttt = { WpmAttemptService: Service };
+      sandbox.x_8897_ttt = { WpmAttemptService: Service };
     }
     const data = {};
     server(data, options, input);
@@ -73,14 +73,14 @@ test.beforeEach(() => {
 // ---------------------------------------------------------------- respond()
 
 test('respond: the action defaults to getState and its result is copied into data', () => {
-  const data = widget('x-snc-ttt-lesson-map', { getLessonMap: () => ({ locale: 'en', units: [] }) })();
+  const data = widget('x-8897-ttt-lesson-map', { getLessonMap: () => ({ locale: 'en', units: [] }) })();
   assert.deepEqual(data, { locale: 'en', units: [] });
 });
 
 test('respond: without the player role nothing runs', () => {
   session.hasRole = false;
   let called = false;
-  const run = widget('x-snc-ttt-dashboard', {
+  const run = widget('x-8897-ttt-dashboard', {
     getDashboard: () => {
       called = true;
       return {};
@@ -95,13 +95,13 @@ test('respond: without the player role nothing runs', () => {
 });
 
 test('respond: an unknown action is an invalid request', () => {
-  const data = widget('x-snc-ttt-dashboard', { getDashboard: () => ({}) })({ action: 'deleteEverything' });
+  const data = widget('x-8897-ttt-dashboard', { getDashboard: () => ({}) })({ action: 'deleteEverything' });
   assert.equal(data.errorCode, 'invalid_request');
   assert.equal(data.errorMessage, 'That request is not valid.');
 });
 
 test('respond: an exception is logged without the input and reported as server_error', () => {
-  const run = widget('x-snc-ttt-history', {
+  const run = widget('x-8897-ttt-history', {
     getHistory: () => {
       throw new Error('boom');
     },
@@ -109,11 +109,11 @@ test('respond: an exception is logged without the input and reported as server_e
   const data = run({ action: 'getState', mode: 'secret-input' });
   assert.equal(data.errorCode, 'server_error');
   assert.equal(data.errorMessage, 'Your history could not be loaded. Try again.');
-  assert.deepEqual(session.errors, ['x-snc-ttt-history getState: boom']);
+  assert.deepEqual(session.errors, ['x-8897-ttt-history getState: boom']);
 });
 
 test('respond: an errorCode without widget wording uses the service default', () => {
-  const data = widget('x-snc-ttt-lesson-map', { getLessonMap: () => ({ errorCode: 'expired' }) })();
+  const data = widget('x-8897-ttt-lesson-map', { getLessonMap: () => ({ errorCode: 'expired' }) })();
   assert.equal(data.isError, true);
   assert.equal(
     data.errorMessage,
@@ -124,11 +124,11 @@ test('respond: an errorCode without widget wording uses the service default', ()
 // ---------------------------------------------------------------- every widget
 
 [
-  'x-snc-ttt-custom-passages',
-  'x-snc-ttt-dashboard',
-  'x-snc-ttt-history',
-  'x-snc-ttt-lesson-map',
-  'x-snc-ttt-typing-session',
+  'x-8897-ttt-custom-passages',
+  'x-8897-ttt-dashboard',
+  'x-8897-ttt-history',
+  'x-8897-ttt-lesson-map',
+  'x-8897-ttt-typing-session',
 ].forEach((name) => {
   test(`${name}: reports not_installed when the app is missing`, () => {
     assert.deepEqual(widget(name, null)({ action: 'getState' }), {
@@ -143,7 +143,7 @@ test('respond: an errorCode without widget wording uses the service default', ()
 
 test('history: getAttempt passes the sysId and words not_found for an attempt', () => {
   let asked = null;
-  const run = widget('x-snc-ttt-history', {
+  const run = widget('x-8897-ttt-history', {
     getAttemptResult: (params) => {
       asked = params;
       return { errorCode: 'not_found' };
@@ -156,7 +156,7 @@ test('history: getAttempt passes the sysId and words not_found for an attempt', 
 
 test('history: getState passes the mode and page', () => {
   let asked = null;
-  widget('x-snc-ttt-history', {
+  widget('x-8897-ttt-history', {
     getHistory: (params) => {
       asked = params;
       return {};
@@ -168,7 +168,7 @@ test('history: getState passes the mode and page', () => {
 });
 
 test('custom passages: a form error keeps the list and is not a widget error', () => {
-  const run = widget('x-snc-ttt-custom-passages', {
+  const run = widget('x-8897-ttt-custom-passages', {
     saveCustomPassage: (params) => ({
       passages: [],
       limit: 100,
@@ -189,7 +189,7 @@ test('custom passages: a form error keeps the list and is not a widget error', (
 
 test('typing session: getState reads the component properties', () => {
   let asked = null;
-  const run = widget('x-snc-ttt-typing-session', {
+  const run = widget('x-8897-ttt-typing-session', {
     getSessionConfig: (request) => {
       asked = request;
       return { locale: 'en', mode: request.mode };
@@ -203,7 +203,7 @@ test('typing session: getState reads the component properties', () => {
 });
 
 test('typing session: an action error keeps the session config', () => {
-  const run = widget('x-snc-ttt-typing-session', {
+  const run = widget('x-8897-ttt-typing-session', {
     getSessionConfig: () => ({ locale: 'en', mode: 'lesson' }),
     startAttempt: () => ({ errorCode: 'locked' }),
   });
@@ -215,7 +215,7 @@ test('typing session: an action error keeps the session config', () => {
 
 test('typing session: a submitted log arrives parsed and the result is merged', () => {
   let submitted = null;
-  const run = widget('x-snc-ttt-typing-session', {
+  const run = widget('x-8897-ttt-typing-session', {
     getSessionConfig: () => ({ locale: 'en' }),
     submitAttempt: (params) => {
       submitted = params;

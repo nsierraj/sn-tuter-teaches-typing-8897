@@ -5,8 +5,8 @@ import { i18n } from '@servicenow/aiux/aiux-services';
 import { navigate } from '@servicenow/aiux/aiux-client';
 import { icon } from '@servicenow/aiux/aiux-directive-icon';
 import setDocumentTitle from '../../utils/document-title.js';
-import '../../widgets/x-snc-ttt-lesson-map/index.js';
-import '../../widgets/x-snc-ttt-typing-session/index.js';
+import '../../widgets/x-8897-ttt-lesson-map/index.js';
+import '../../widgets/x-8897-ttt-typing-session/index.js';
 
 const { acl } = decorators;
 
@@ -27,8 +27,8 @@ function backToMap() {
  * Back button returns to the map. The map stays mounted (hidden) while a
  * lesson is open and is refreshed after every scored attempt.
  */
-@customElement('x-snc-ttt-lessons-page')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@customElement('x-8897-ttt-lessons-page')
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 export default class LessonsPage extends AIUXElement {
   static styles = css`
     :host {
@@ -65,7 +65,7 @@ export default class LessonsPage extends AIUXElement {
   }
 
   _onScored = () => {
-    this.renderRoot.querySelector('x-snc-ttt-lesson-map')?.refresh();
+    this.renderRoot.querySelector('x-8897-ttt-lesson-map')?.refresh();
   };
 
   render() {
@@ -85,16 +85,16 @@ export default class LessonsPage extends AIUXElement {
         ? html`<a class="aiux-link w-fit" href="${basePath}/lessons">
               ${icon({ name: 'arrow-left', size: 'sm' })} ${i18n.getMessage('All lessons')}
             </a>
-            <x-snc-ttt-typing-session
+            <x-8897-ttt-typing-session
               mode="lesson"
               lesson-id=${lessonId}
               @attempt-scored=${this._onScored}
               @next-lesson=${openLesson}
               @session-exit=${backToMap}
-            ></x-snc-ttt-typing-session>`
+            ></x-8897-ttt-typing-session>`
         : nothing}
       <div ?hidden=${!!lessonId}>
-        <x-snc-ttt-lesson-map @lesson-select=${openLesson}></x-snc-ttt-lesson-map>
+        <x-8897-ttt-lesson-map @lesson-select=${openLesson}></x-8897-ttt-lesson-map>
       </div>
     </div>`;
   }

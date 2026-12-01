@@ -3,13 +3,13 @@ import { customElement } from 'lit/decorators.js';
 import { AIUXElement, decorators } from '@servicenow/aiux/aiux-components-core';
 import { i18n } from '@servicenow/aiux/aiux-services';
 import setDocumentTitle from '../../utils/document-title.js';
-import '../../widgets/x-snc-ttt-history/index.js';
+import '../../widgets/x-8897-ttt-history/index.js';
 
 const { acl } = decorators;
 
 /** /history (APPLICATION_SPEC B3.5). */
-@customElement('x-snc-ttt-history-page')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@customElement('x-8897-ttt-history-page')
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 export default class HistoryPage extends AIUXElement {
   static styles = css`
     :host {
@@ -31,7 +31,7 @@ export default class HistoryPage extends AIUXElement {
           )}
         </p>
       </header>
-      <x-snc-ttt-history></x-snc-ttt-history>
+      <x-8897-ttt-history></x-8897-ttt-history>
     </div>`;
   }
 }

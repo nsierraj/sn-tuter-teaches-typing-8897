@@ -7,7 +7,7 @@ import { BusinessRule } from '@servicenow/sdk/core'
 export const attemptGuard = BusinessRule({
     $id: Now.ID['br_attempt_guard'],
     name: 'Attempt - force owner, state and snapshot; clear scores',
-    table: 'x_snc_ttt_attempt',
+    table: 'x_8897_ttt_attempt',
     when: 'before',
     action: ['insert'],
     order: 100,
@@ -19,7 +19,7 @@ export const attemptGuard = BusinessRule({
 export const lessonTextNormalize = BusinessRule({
     $id: Now.ID['br_text_normalize_lesson'],
     name: 'Lesson - normalize text',
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     when: 'before',
     action: ['insert', 'update'],
     order: 200,
@@ -30,7 +30,7 @@ export const lessonTextNormalize = BusinessRule({
 export const passageTextNormalize = BusinessRule({
     $id: Now.ID['br_text_normalize_passage'],
     name: 'Speed-test passage - normalize text',
-    table: 'x_snc_ttt_passage',
+    table: 'x_8897_ttt_passage',
     when: 'before',
     action: ['insert', 'update'],
     order: 200,
@@ -42,7 +42,7 @@ export const passageTextNormalize = BusinessRule({
 export const customTextNormalize = BusinessRule({
     $id: Now.ID['br_text_normalize_custom'],
     name: 'Custom passage - normalize text',
-    table: 'x_snc_ttt_custom_passage',
+    table: 'x_8897_ttt_custom_passage',
     when: 'before',
     action: ['insert', 'update'],
     order: 200,
@@ -54,7 +54,7 @@ export const customTextNormalize = BusinessRule({
 export const customOwnerLimit = BusinessRule({
     $id: Now.ID['br_custom_owner_limit'],
     name: 'Custom passage - force owner and limit to 100',
-    table: 'x_snc_ttt_custom_passage',
+    table: 'x_8897_ttt_custom_passage',
     when: 'before',
     action: ['insert'],
     order: 100,
@@ -65,7 +65,7 @@ export const customOwnerLimit = BusinessRule({
 export const lessonOrderUnique = BusinessRule({
     $id: Now.ID['br_lesson_order_unique'],
     name: 'Lesson - unique order and valid thresholds',
-    table: 'x_snc_ttt_lesson',
+    table: 'x_8897_ttt_lesson',
     when: 'before',
     action: ['insert', 'update'],
     order: 100,

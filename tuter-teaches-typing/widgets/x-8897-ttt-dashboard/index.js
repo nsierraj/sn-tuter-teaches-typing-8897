@@ -53,7 +53,7 @@ function sparklineData(points) {
  * Home dashboard (APPLICATION_SPEC B3.1, C5.5). Links are app-relative to the
  * `basePath` the host page passes in, so the router handles them in place.
  */
-@customElement('x-snc-ttt-dashboard')
+@customElement('x-8897-ttt-dashboard')
 @name('Typing Dashboard')
 @description(
   "Shows the signed-in user's Abel Tuter Teaches Typing progress: best speed-test AWPM, recent accuracy, lessons completed, a trend sparkline and a link to the next lesson.",
@@ -62,7 +62,7 @@ function sparklineData(points) {
 @category('custom')
 @chatCompatible(false)
 @server('./server-script.js')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 @discoverable(true)
 export default class TypingDashboard extends AIUXWidgetElement {
   static fetchDataOnConnect = false;

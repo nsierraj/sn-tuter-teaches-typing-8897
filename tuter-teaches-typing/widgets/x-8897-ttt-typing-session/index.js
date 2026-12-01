@@ -10,12 +10,12 @@ import {
 import { i18n } from '@servicenow/aiux/aiux-services';
 import { AriaLiveController } from '@servicenow/aiux/aiux-controller-aria-live';
 import { icon } from '@servicenow/aiux/aiux-directive-icon';
-import '../../components/x-snc-ttt-passage-view.js';
-import '../../components/x-snc-ttt-virtual-keyboard.js';
-import '../../components/x-snc-ttt-speed-gauge.js';
-import '../../components/x-snc-ttt-coach-card.js';
-import '../../components/x-snc-ttt-stats-card.js';
-import '../../components/x-snc-ttt-road-trip.js';
+import '../../components/x-8897-ttt-passage-view.js';
+import '../../components/x-8897-ttt-virtual-keyboard.js';
+import '../../components/x-8897-ttt-speed-gauge.js';
+import '../../components/x-8897-ttt-coach-card.js';
+import '../../components/x-8897-ttt-stats-card.js';
+import '../../components/x-8897-ttt-road-trip.js';
 import { formatClock, formatInteger } from '../../utils/format.js';
 import productName from '../../utils/product-name.js';
 
@@ -75,7 +75,7 @@ function renderLoading() {
  *   next-lesson     {lessonId}
  *   session-exit    {mode}
  */
-@customElement('x-snc-ttt-typing-session')
+@customElement('x-8897-ttt-typing-session')
 @name('Abel Tuter Teaches Typing')
 @description(
   'Abel Tuter Teaches Typing: a typing game with lessons, timed speed tests and custom passages that scores words per minute, accuracy and errors for the signed-in user.',
@@ -86,7 +86,7 @@ function renderLoading() {
 @category('custom')
 @chatCompatible(false)
 @server('./server-script.js')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 @discoverable(true)
 export default class TypingSession extends AIUXWidgetElement {
   static properties = {
@@ -493,7 +493,7 @@ export default class TypingSession extends AIUXWidgetElement {
       nextLessonId: result.nextLessonId || null,
     });
     await this.updateComplete;
-    const coach = this.renderRoot.querySelector('x-snc-ttt-coach-card');
+    const coach = this.renderRoot.querySelector('x-8897-ttt-coach-card');
     await coach?.updateComplete;
     coach?.focusHeadline();
   }
@@ -841,11 +841,11 @@ export default class TypingSession extends AIUXWidgetElement {
               </span>
             </div>
             <div class="ms-auto w-36 sm:w-44" aria-hidden="true">
-              <x-snc-ttt-speed-gauge
+              <x-8897-ttt-speed-gauge
                 .value=${wpm}
                 .target=${this._config?.lesson?.targetNetWpm || 0}
                 locale=${this._locale}
-              ></x-snc-ttt-speed-gauge>
+              ></x-8897-ttt-speed-gauge>
             </div>`
         : nothing}
     </div>`;
@@ -886,7 +886,7 @@ export default class TypingSession extends AIUXWidgetElement {
   _renderDrive() {
     const elapsed = this._elapsed;
     const limit = this._selectedDuration * 1000;
-    return html`<x-snc-ttt-road-trip
+    return html`<x-8897-ttt-road-trip
         .text=${this._text}
         .typed=${this._typed}
         .phase=${this._phase}
@@ -898,7 +898,7 @@ export default class TypingSession extends AIUXWidgetElement {
         .clockLabel=${i18n.getMessage('Time left')}
         .showStats=${this._prefs.showLiveStats}
         locale=${this._locale}
-        >${this._renderInput(true)}</x-snc-ttt-road-trip
+        >${this._renderInput(true)}</x-8897-ttt-road-trip
       >
       <p id="passage-text" hidden>${this._text}</p>
       <div class="flex flex-col gap-1">
@@ -941,12 +941,12 @@ export default class TypingSession extends AIUXWidgetElement {
                 'The passage appears when you start the test. The clock starts with your first keystroke.',
               )}
             </p>`
-          : html`<x-snc-ttt-passage-view
+          : html`<x-8897-ttt-passage-view
               aria-hidden="true"
               .text=${this._text}
               .typed=${this._typed}
               ?active=${phase === 'typing'}
-            ></x-snc-ttt-passage-view>`}
+            ></x-8897-ttt-passage-view>`}
         ${phase === 'countdown'
           ? html`<div
               class="absolute inset-0 flex items-center justify-center rounded-box bg-base-100"
@@ -969,7 +969,7 @@ export default class TypingSession extends AIUXWidgetElement {
       ${playing || phase === 'submitting' ? this._renderLiveBar() : nothing}
       ${prefs.showKeyboard
         ? html`<div class="hidden md:block" aria-hidden="true">
-            <x-snc-ttt-virtual-keyboard
+            <x-8897-ttt-virtual-keyboard
               next-key=${nextChar}
               error-key=${phase === 'typing' ? this._errorKey : ''}
               .errorPulse=${this._errorPulse}
@@ -977,7 +977,7 @@ export default class TypingSession extends AIUXWidgetElement {
                 ? this._config?.lesson?.focusKeys || ''
                 : ''}
               ?show-hands=${prefs.showHands}
-            ></x-snc-ttt-virtual-keyboard>
+            ></x-8897-ttt-virtual-keyboard>
           </div>`
         : nothing}
     `;
@@ -1058,13 +1058,13 @@ export default class TypingSession extends AIUXWidgetElement {
       : i18n.getMessage('Back to custom lessons');
     return html`<div class="flex flex-col gap-4">
       <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
-        <x-snc-ttt-coach-card .headline=${coach.headline || ''}></x-snc-ttt-coach-card>
+        <x-8897-ttt-coach-card .headline=${coach.headline || ''}></x-8897-ttt-coach-card>
         ${r.flagged
           ? nothing
-          : html`<x-snc-ttt-stats-card
+          : html`<x-8897-ttt-stats-card
               .result=${r}
               locale=${this._locale}
-            ></x-snc-ttt-stats-card>`}
+            ></x-8897-ttt-stats-card>`}
       </div>
       <div class="flex flex-wrap items-center gap-2">
         ${r.personalBest
@@ -1100,7 +1100,7 @@ export default class TypingSession extends AIUXWidgetElement {
             </ul>
             ${this._prefs.showKeyboard
               ? html`<div class="hidden md:block" aria-hidden="true">
-                  <x-snc-ttt-virtual-keyboard .heat=${heat}></x-snc-ttt-virtual-keyboard>
+                  <x-8897-ttt-virtual-keyboard .heat=${heat}></x-8897-ttt-virtual-keyboard>
                 </div>`
               : nothing}
           </section>`

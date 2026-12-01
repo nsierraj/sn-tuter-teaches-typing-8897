@@ -1,4 +1,4 @@
-// `pnpm deploy`: installs the app with `now-sdk install`, passing through any
+// `pnpm run deploy`: installs the app with `now-sdk install`, passing through any
 // extra arguments (e.g. --reinstall, --auth <alias>).
 //
 // now-sdk normally uses the default login saved with `now-sdk auth`. When this

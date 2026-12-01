@@ -12,7 +12,7 @@ const COACH_IMAGE = '/aiux/tuter-teaches-typing/public/coach.svg';
  * alt); the headline is a real heading that the results panel focuses first
  * (B7.9) through focusHeadline().
  */
-@customElement('x-snc-ttt-coach-card')
+@customElement('x-8897-ttt-coach-card')
 export default class CoachCard extends AIUXElement {
   static properties = {
     headline: { type: String },

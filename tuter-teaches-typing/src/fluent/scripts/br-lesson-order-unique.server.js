@@ -1,4 +1,4 @@
-// br_lesson_order_unique - before insert/update on x_snc_ttt_lesson (C10).
+// br_lesson_order_unique - before insert/update on x_8897_ttt_lesson (C10).
 // Keeps `order` unique among active lessons (it sets the unlock sequence) and
 // keeps the pass thresholds inside their C2 ranges.
 (function executeRule(current, _previous) {
@@ -28,7 +28,7 @@
   }
   // Plain GlideRecord on purpose: uniqueness must be checked against every
   // active lesson, not only the ones the caller can read.
-  duplicate = new GlideRecord('x_snc_ttt_lesson');
+  duplicate = new GlideRecord('x_8897_ttt_lesson');
   duplicate.addQuery('active', true);
   duplicate.addQuery('order', current.getValue('order'));
   duplicate.addQuery('sys_id', '!=', current.getUniqueValue());

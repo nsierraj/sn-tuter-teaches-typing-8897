@@ -96,8 +96,8 @@ export default [
           ],
         },
       ],
-      // The app's scope name (x_snc_ttt) is fixed by the platform.
-      camelcase: ['error', { properties: 'never', ignoreDestructuring: false, allow: ['^x_snc_ttt'] }],
+      // The app's scope name (x_8897_ttt) is fixed by the platform.
+      camelcase: ['error', { properties: 'never', ignoreDestructuring: false, allow: ['^x_8897_ttt'] }],
       // Widget server scripts return their result by filling in `data`.
       'no-param-reassign': [
         'error',
@@ -153,7 +153,7 @@ export default [
     languageOptions: {
       globals: {
         Class: 'readonly',
-        x_snc_ttt: 'readonly',
+        x_8897_ttt: 'readonly',
         GlideRecord: 'readonly',
         GlideRecordSecure: 'readonly',
         GlideAggregate: 'readonly',

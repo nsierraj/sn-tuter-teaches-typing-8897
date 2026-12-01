@@ -1,5 +1,5 @@
 /* global WpmAttemptService */
-// br_attempt_guard - before insert on x_snc_ttt_attempt (C10, A2.5).
+// br_attempt_guard - before insert on x_8897_ttt_attempt (C10, A2.5).
 //
 // For every caller: the mode must be valid and must match its reference.
 // For non-admins: force ownership, state and start time; clear every score
@@ -58,7 +58,7 @@
     return;
   }
 
-  if (gs.hasRole('x_snc_ttt.admin')) {
+  if (gs.hasRole('x_8897_ttt.admin')) {
     if (!current.getValue('started_on')) {
       current.setValue('started_on', new GlideDateTime().getValue());
     }
@@ -79,7 +79,7 @@
   if (mode === 'lesson') {
     // Plain GlideRecord on purpose: the snapshot must come from the stored
     // lesson, whatever the caller submitted.
-    lesson = new GlideRecord('x_snc_ttt_lesson');
+    lesson = new GlideRecord('x_8897_ttt_lesson');
     if (!lesson.get(current.getValue('lesson'))) {
       abort(gs.getMessage('That lesson was not found.'));
       return;
@@ -94,7 +94,7 @@
     current.setValue('passage_text', lesson.getValue('text'));
   } else if (mode === 'custom') {
     // Plain GlideRecord on purpose: ownership is checked here explicitly.
-    custom = new GlideRecord('x_snc_ttt_custom_passage');
+    custom = new GlideRecord('x_8897_ttt_custom_passage');
     if (
       !custom.get(current.getValue('custom_passage'))
       || custom.getValue('user') !== gs.getUserID()

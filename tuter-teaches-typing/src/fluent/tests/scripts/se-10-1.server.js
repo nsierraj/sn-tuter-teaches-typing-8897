@@ -54,7 +54,7 @@ function typeEvenly(text, totalMs) {
 }
 
 function svc() {
-  return new x_snc_ttt.WpmAttemptService();
+  return new x_8897_ttt.WpmAttemptService();
 }
 
 function asUser(userName) {
@@ -66,7 +66,7 @@ function asUser(userName) {
 }
 
 function lessonByOrder(n) {
-  var gr = new GlideRecord('x_snc_ttt_lesson');
+  var gr = new GlideRecord('x_8897_ttt_lesson');
   gr.addActiveQuery();
   gr.addQuery('order', n);
   gr.setLimit(1);
@@ -78,7 +78,7 @@ function lessonByOrder(n) {
 }
 
 function passageText(title) {
-  var gr = new GlideRecord('x_snc_ttt_passage');
+  var gr = new GlideRecord('x_8897_ttt_passage');
   gr.addQuery('title', title);
   gr.setLimit(1);
   gr.query();
@@ -86,7 +86,7 @@ function passageText(title) {
 }
 
 function attemptRecord(attemptId) {
-  var gr = new GlideRecord('x_snc_ttt_attempt');
+  var gr = new GlideRecord('x_8897_ttt_attempt');
   return gr.get(attemptId) ? gr : null;
 }
 
@@ -106,7 +106,7 @@ function lastOffset(log) {
 // Test-only system write: sets started_on to now - seconds so the server sees
 // that much elapsed time (§4.4). Plain GlideRecord works while impersonating.
 function backdate(attemptId, seconds) {
-  var gr = new GlideRecord('x_snc_ttt_attempt');
+  var gr = new GlideRecord('x_8897_ttt_attempt');
   if (gr.get(attemptId)) {
     var started = new GlideDateTime();
     started.addSeconds(-seconds);
@@ -219,16 +219,16 @@ function userRecord(userName) {
 function profileWpm(userName) {
   var gr = userRecord(userName);
   return {
-    latest: gr.getValue('x_snc_ttt_words_per_minute_latest'),
-    best: gr.getValue('x_snc_ttt_words_per_minute_best')
+    latest: gr.getValue('x_8897_ttt_words_per_minute_latest'),
+    best: gr.getValue('x_8897_ttt_words_per_minute_best')
   };
 }
 
 // Test-only system write of a player's profile WPM.
 function setProfileWpm(userName, latest, best) {
   var gr = userRecord(userName);
-  gr.setValue('x_snc_ttt_words_per_minute_latest', latest);
-  gr.setValue('x_snc_ttt_words_per_minute_best', best);
+  gr.setValue('x_8897_ttt_words_per_minute_latest', latest);
+  gr.setValue('x_8897_ttt_words_per_minute_best', best);
   gr.setWorkflow(false);
   gr.autoSysFields(false);
   gr.update();
@@ -236,7 +236,7 @@ function setProfileWpm(userName, latest, best) {
 
 // Creates a custom passage as the session user (GlideRecordSecure).
 function newCustomPassage(title, text) {
-  var gr = new GlideRecordSecure('x_snc_ttt_custom_passage');
+  var gr = new GlideRecordSecure('x_8897_ttt_custom_passage');
   gr.initialize();
   gr.setValue('title', title);
   gr.setValue('text', text);
@@ -244,14 +244,14 @@ function newCustomPassage(title, text) {
 }
 
 function practiceCustom(passageId) {
-  var custom = new GlideRecord('x_snc_ttt_custom_passage');
+  var custom = new GlideRecord('x_8897_ttt_custom_passage');
   custom.get(passageId);
   var start = svc().startAttempt({mode: 'custom', customId: passageId});
   return submitAfter(start.attempt.sysId, typeEvenly(custom.getValue('text'), 30000), 'complete');
 }
 
 function latestAttempt(userName) {
-  var gr = new GlideRecord('x_snc_ttt_attempt');
+  var gr = new GlideRecord('x_8897_ttt_attempt');
   gr.addQuery('user', asUser(userName));
   gr.orderByDesc('sys_created_on');
   gr.setLimit(1);
@@ -260,7 +260,7 @@ function latestAttempt(userName) {
 }
 
 function attemptCount(userName, extraQuery) {
-  return countRows('x_snc_ttt_attempt', 'user=' + asUser(userName) + (extraQuery ? '^' + extraQuery : ''));
+  return countRows('x_8897_ttt_attempt', 'user=' + asUser(userName) + (extraQuery ? '^' + extraQuery : ''));
 }
 
 function findLesson(map, sysId) {
@@ -277,8 +277,8 @@ function findLesson(map, sysId) {
 
 describe('content ACLs', function contentAcls() {
   it('deny players', function denyPlayers() {
-    var before = countRows('x_snc_ttt_lesson', '');
-    var lesson = new GlideRecordSecure('x_snc_ttt_lesson');
+    var before = countRows('x_8897_ttt_lesson', '');
+    var lesson = new GlideRecordSecure('x_8897_ttt_lesson');
     var l1;
     var edit;
     var sp1;
@@ -288,17 +288,17 @@ describe('content ACLs', function contentAcls() {
     lesson.setValue('order', 99);
     lesson.setValue('text', repeatTo('sneaky lesson text ', 80));
     lesson.insert();
-    expect(countRows('x_snc_ttt_lesson', '')).toBe(before);
+    expect(countRows('x_8897_ttt_lesson', '')).toBe(before);
 
     l1 = lessonByOrder(1);
-    edit = new GlideRecordSecure('x_snc_ttt_lesson');
+    edit = new GlideRecordSecure('x_8897_ttt_lesson');
     edit.get(l1.sys_id);
     expect(edit.canWrite()).toBe(false);
     edit.setValue('text', repeatTo('changed text here ', 80));
     edit.update();
     expect(lessonByOrder(1).text).toBe(l1.text);
 
-    sp1 = new GlideRecordSecure('x_snc_ttt_passage');
+    sp1 = new GlideRecordSecure('x_8897_ttt_passage');
     sp1.addQuery('title', 'ATF SP1');
     sp1.query();
     expect(sp1.next()).toBe(true);

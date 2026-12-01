@@ -8,7 +8,7 @@
 export default function server(data, _options, input) {
   var service;
   try {
-    service = new x_snc_ttt.WpmAttemptService();
+    service = new x_8897_ttt.WpmAttemptService();
   } catch (e) {
     data.isError = true;
     data.errorCode = 'not_installed';
@@ -19,7 +19,7 @@ export default function server(data, _options, input) {
   }
 
   service.respond(data, input, {
-    widget: 'x-snc-ttt-history',
+    widget: 'x-8897-ttt-history',
     handlers: {
       getState: function getState(params) {
         return service.getHistory({ mode: params.mode, page: params.page });

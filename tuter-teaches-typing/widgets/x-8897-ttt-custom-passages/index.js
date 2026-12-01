@@ -33,7 +33,7 @@ const TEXT_MAX = 2000;
  * texts with New, Edit, Delete and Practice. Fires `passage-practice`
  * {passageId}; the host page opens the typing session.
  */
-@customElement('x-snc-ttt-custom-passages')
+@customElement('x-8897-ttt-custom-passages')
 @name('Custom Passages')
 @description(
   'Lets the signed-in user create, edit, delete and practice their own Abel Tuter Teaches Typing typing passages.',
@@ -42,7 +42,7 @@ const TEXT_MAX = 2000;
 @category('custom')
 @chatCompatible(false)
 @server('./server-script.js')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 @discoverable(true)
 export default class CustomPassages extends AIUXWidgetElement {
   static fetchDataOnConnect = false;

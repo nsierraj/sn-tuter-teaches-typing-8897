@@ -8,7 +8,7 @@
 export default function server(data, _options, input) {
   var service;
   try {
-    service = new x_snc_ttt.WpmAttemptService();
+    service = new x_8897_ttt.WpmAttemptService();
   } catch (e) {
     data.isError = true;
     data.errorCode = 'not_installed';
@@ -19,7 +19,7 @@ export default function server(data, _options, input) {
   }
 
   service.respond(data, input, {
-    widget: 'x-snc-ttt-custom-passages',
+    widget: 'x-8897-ttt-custom-passages',
     handlers: {
       getState: function getState() {
         return service.getCustomPassages();

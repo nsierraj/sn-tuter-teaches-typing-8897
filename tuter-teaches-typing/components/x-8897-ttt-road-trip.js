@@ -144,7 +144,7 @@ function renderWheel() {
  * and shows the focus ring on the cockpit. The scene is decorative
  * (aria-hidden); the dashboard readouts are text.
  */
-@customElement('x-snc-ttt-road-trip')
+@customElement('x-8897-ttt-road-trip')
 export default class RoadTripView extends AIUXElement {
   static properties = {
     text: { type: String },

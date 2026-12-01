@@ -1,14 +1,13 @@
-// Home dashboard - server script (APPLICATION_SPEC B3.1, C5.5).
+// Lesson Map - server script (APPLICATION_SPEC C5.2).
 //
-// A thin adapter over WpmAttemptService.getDashboard() (C4.6): best
-// speed-test AWPM, recent accuracy, lesson progress, the next lesson and an
-// AWPM sparkline.
+// A thin adapter over WpmAttemptService (C4.6): status comes from one
+// aggregate over the caller's passed attempts; no progress table is stored.
 //
 // Written in ES5 style (var/function) for the Glide script engine.
 export default function server(data, _options, input) {
   var service;
   try {
-    service = new x_snc_ttt.WpmAttemptService();
+    service = new x_8897_ttt.WpmAttemptService();
   } catch (e) {
     data.isError = true;
     data.errorCode = 'not_installed';
@@ -19,14 +18,14 @@ export default function server(data, _options, input) {
   }
 
   service.respond(data, input, {
-    widget: 'x-snc-ttt-dashboard',
+    widget: 'x-8897-ttt-lesson-map',
     handlers: {
       getState: function getState() {
-        return service.getDashboard();
+        return service.getLessonMap();
       }
     },
     messages: {
-      server_error: gs.getMessage('Your progress could not be loaded. Try again.')
+      server_error: gs.getMessage('The lessons could not be loaded. Try again.')
     }
   });
 }

@@ -36,5 +36,5 @@ The ServiceNow agent packs are declared in `package.json` dev dependencies, so t
 pnpm dev
 pnpm build
 pnpm lint
-pnpm deploy
+pnpm run deploy
 ```

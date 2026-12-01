@@ -12,9 +12,9 @@ import '@servicenow/aiux/aiux-components-dialog';
 import '@servicenow/aiux/aiux-components-empty-state-content';
 import '@servicenow/aiux/aiux-components-pagination';
 import '@servicenow/aiux/aiux-components-visualizations-axis';
-import '../../components/x-snc-ttt-virtual-keyboard.js';
-import '../../components/x-snc-ttt-coach-card.js';
-import '../../components/x-snc-ttt-stats-card.js';
+import '../../components/x-8897-ttt-virtual-keyboard.js';
+import '../../components/x-8897-ttt-coach-card.js';
+import '../../components/x-8897-ttt-stats-card.js';
 import { formatInteger, formatPercent } from '../../utils/format.js';
 
 const {
@@ -84,7 +84,7 @@ function modeLabel(mode) {
  * worst keys is the accessible equivalent of the heatmap, and the trend has a
  * table view. Selecting a row opens that attempt's results, read-only.
  */
-@customElement('x-snc-ttt-history')
+@customElement('x-8897-ttt-history')
 @name('Typing History')
 @description(
   "Shows the signed-in user's completed Abel Tuter Teaches Typing attempts with a mode filter, an adjusted-speed trend chart and a weak-keys heatmap.",
@@ -93,7 +93,7 @@ function modeLabel(mode) {
 @category('custom')
 @chatCompatible(false)
 @server('./server-script.js')
-@acl([{ decision: 'allow_if', roles: ['x_snc_ttt.user'] }])
+@acl([{ decision: 'allow_if', roles: ['x_8897_ttt.user'] }])
 @discoverable(true)
 export default class TypingHistory extends AIUXWidgetElement {
   static fetchDataOnConnect = false;
@@ -275,7 +275,7 @@ export default class TypingHistory extends AIUXWidgetElement {
           </p>`}
       ${keys.length
         ? html`<div class="hidden md:block" aria-hidden="true">
-            <x-snc-ttt-virtual-keyboard .heat=${heat}></x-snc-ttt-virtual-keyboard>
+            <x-8897-ttt-virtual-keyboard .heat=${heat}></x-8897-ttt-virtual-keyboard>
           </div>`
         : nothing}
     </section>`;
@@ -384,13 +384,13 @@ export default class TypingHistory extends AIUXWidgetElement {
         ? html`<div class="flex flex-col gap-4">
             <p class="text-sm text-text-secondary">${result.completedOn}</p>
             <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
-              <x-snc-ttt-coach-card .headline=${result.coach?.headline || ''}></x-snc-ttt-coach-card>
+              <x-8897-ttt-coach-card .headline=${result.coach?.headline || ''}></x-8897-ttt-coach-card>
               ${result.flagged
                 ? nothing
-                : html`<x-snc-ttt-stats-card
+                : html`<x-8897-ttt-stats-card
                     .result=${result}
                     locale=${detail.locale || this._locale}
-                  ></x-snc-ttt-stats-card>`}
+                  ></x-8897-ttt-stats-card>`}
             </div>
             <p class="text-text-primary">
               <strong>${result.coach?.headline}</strong>

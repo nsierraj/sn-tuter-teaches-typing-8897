@@ -55,7 +55,7 @@ const FINGER_SHAPES = {
  * - `focusKeys`: the lesson's focus keys, outlined.
  * - `heat`: {keyChar: 0..1} miss rates for the weak-keys heatmap.
  */
-@customElement('x-snc-ttt-virtual-keyboard')
+@customElement('x-8897-ttt-virtual-keyboard')
 export default class VirtualKeyboard extends AIUXElement {
   static properties = {
     nextKey: { type: String, attribute: 'next-key' },

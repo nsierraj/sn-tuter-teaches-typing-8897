@@ -6,9 +6,9 @@
 // passage widget can validate with the same code before saving.
 (function executeRule(current, _previous) {
   var KINDS = {
-    x_snc_ttt_lesson: 'lesson',
-    x_snc_ttt_passage: 'passage',
-    x_snc_ttt_custom_passage: 'custom'
+    x_8897_ttt_lesson: 'lesson',
+    x_8897_ttt_passage: 'passage',
+    x_8897_ttt_custom_passage: 'custom'
   };
 
   var title;
